@@ -11,12 +11,12 @@
 
 | type | open | in-progress | deferred | done | abandoned | total |
 | --- | --- | --- | --- | --- | --- | --- |
-| task | 37 | 7 | 10 | 184 | 0 | **238** |
+| task | 41 | 0 | 12 | 185 | 0 | **238** |
 | bug | 1 | 0 | 0 | 52 | 0 | **53** |
 | change | 0 | 0 | 0 | 93 | 0 | **93** |
-| decision | 0 | 0 | 1 | 52 | 8 | **61** |
+| decision | 0 | 0 | 1 | 53 | 8 | **62** |
 | question | 7 | 0 | 0 | 0 | 0 | **7** |
-| **total** | **45** | **7** | **11** | **381** | **8** | **452** |
+| **total** | **49** | **0** | **13** | **383** | **8** | **453** |
 
 ## Open work
 
@@ -26,9 +26,8 @@
 | R-0142 | task | open | — | — | Two live login pages, and the one members get bounced to has no 집사등록 and no tests | [detail](./records/R-0142.md) |
 | R-0144 | question | open | — | — | Should the about page render `sections`? | [detail](./records/R-0144.md) |
 | R-0165 | task | open | — | §4 | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
-| R-0166 | task | in-progress | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
-| R-0168 | task | in-progress | — | §5 | Visual/UX consistency — Core done 2026-06-30; folds into the new cross-cutting | [detail](./records/R-0168.md) |
-| R-0174 | task | in-progress | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
+| R-0166 | task | open | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
+| R-0174 | task | open | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
 | R-0176 | task | open | — | §6 | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
 | R-0177 | task | open | — | §6 | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
 | R-0178 | task | open | — | §6 | Tables → cards — list views reflow to stacked cards or scrollable tables on narrow screens | [detail](./records/R-0178.md) |
@@ -40,16 +39,14 @@
 | R-0196 | task | open | — | §7 | Structured logging — replace ad-hoc `console.*` with per-module loggers, and never log secrets | [detail](./records/R-0196.md) |
 | R-0202 | task | open | — | §7 | Request validation — no zod/schema at API boundaries. | [detail](./records/R-0202.md) |
 | R-0203 | task | open | — | §7 | Upload-on-edit for posts (shared media-upload util) | [detail](./records/R-0203.md) |
-| R-0208 | task | in-progress | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
+| R-0208 | task | open | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
 | R-0215 | task | open | — | §8 | Verify Kakao scopes + document received fields (compliance-plan task 8). | [detail](./records/R-0215.md) |
 | R-0216 | task | open | — | §8 | Professional/legal review of the policy text + consent flows before scaling. | [detail](./records/R-0216.md) |
 | R-0217 | task | open | — | §8 | Security audit vs the PIPA safety-measures standard (compliance-plan task 7). | [detail](./records/R-0217.md) |
-| R-0224 | task | in-progress | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
+| R-0224 | task | open | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
 | R-0246 | task | open | — | §10d | A CMS-controlled toggle for whether multiple upload is allowed | [detail](./records/R-0246.md) |
 | R-0253 | task | open | — | §10d | D3 — align the media-section order across composers (proposed, still not decided) | [detail](./records/R-0253.md) |
 | R-0324 | task | open | — | §10u | U8 — one browser confirmation of the /admin/* screens, which were never seen rendered | [detail](./records/R-0324.md) |
-| R-0328 | task | in-progress | — | — | Plan — 입양홍보 posts + per-cat 입양정보 | [detail](../docs/planning/completed/adoption-promotion-and-cat-adoption-info-plan.md) |
-| R-0333 | task | in-progress | — | §4 | Plan — 급식소 관리 (feeding-station points) admin CMS | [detail](../docs/planning/completed/feeding-station-points-admin-cms-plan.md) |
 | R-0344 | task | open | — | — | Prerequisites for a real mountain #2 | [detail](../docs/planning/pending/mountain-2-prerequisites.md) |
 | R-0345 | task | open | — | — | Subdomain → path-based tenancy — execution plan — 20260728 | [detail](../docs/planning/pending/tenancy-path-migration-plan-20260728.md) |
 | R-0347 | bug | open | — | — | Signing out issues an unauthenticated Firestore permission read, and the catch swallows it | [detail](./records/R-0347.md) |
@@ -91,6 +88,10 @@
   - _Deferred — e2e Phase 8: belongs to the separate perf workstream (§4 perf item), not this suite._
 - **R-0238** (§10) — YouTube tagging admin flows (external API).
   - _Deferred — e2e Phase 8 (playwright-ci-plan.md §8), an explicitly-parked extension: external API. Blocks nothing in the completed suite._
+- **R-0328** — Plan — 입양홍보 posts + per-cat 입양정보
+  - _Still parked on the owner-owed rule deploy and browser verification. Status corrected from in-progress to deferred, which is what a named blocking condition means._
+- **R-0333** (§4) — Plan — 급식소 관리 (feeding-station points) admin CMS
+  - _Still parked on the owner-owed rule deploy. Status corrected from in-progress to deferred, which is what a named blocking condition means._
 - **R-0362** — 촬영일 is guessed from the filename when it should be read from the file's own metadata
   - _the owner deferred this explicitly on 2026-07-27 and does not want it picked up — restart only if the owner asks for it. Recorded to explain why 촬영일 comes out empty on an iPhone upload, not to schedule the work_
 - **R-0365** — Compliance carry-overs — legal review, signup consent, a PIPA audit, and Kakao scope verification
@@ -280,15 +281,15 @@
 | R-0163 | task | done | — | §4 | Touch-target sizing, hit areas, and hover-only affordances that do not exist on touch | [detail](./records/R-0163.md) |
 | R-0164 | task | done | — | §4 | Mobile nav + auth-flow fixes (2026-07-10, off-plan — DEBUG_LOG ×2, FEATURE_MOD_LOG). | [detail](./records/R-0164.md) |
 | R-0165 | task | open | — | §4 | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
-| R-0166 | task | in-progress | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
+| R-0166 | task | open | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
 | R-0167 | task | done | — | §5 | ✅ Spreadsheet-grid cat editor (shipped 2026-06-29) | [detail](./records/R-0167.md) |
-| R-0168 | task | in-progress | — | §5 | Visual/UX consistency — Core done 2026-06-30; folds into the new cross-cutting | [detail](./records/R-0168.md) |
+| R-0168 | task | done | — | §5 | Visual/UX consistency — Core done 2026-06-30; folds into the new cross-cutting | [detail](./records/R-0168.md) |
 | R-0169 | task | done | superseded | §5 | ✅ AdminAuth hardening (UX side) — DONE (2026-06-29 → 2026-06-30). | [detail](./records/R-0169.md) |
 | R-0170 | task | done | — | §5 | Emergency-bypass buttons removed (commit 0cd9c2c) | [detail](./records/R-0170.md) |
 | R-0171 | task | done | — | §5 | 10s init-timeout removed (commit dc1d748) — a vestigial guard for the long-fixed indexedDB persistence hang | [detail](./records/R-0171.md) |
 | R-0172 | task | done | — | §5 | Dead/duplicate cleanup (routes + example) — ✅ removed in Phase 3A | [detail](./records/R-0172.md) |
 | R-0173 | task | done | — | §5 | ✅ react-admin decision — REMOVED (2026-06-29); the whole subsystem was dead | [detail](./records/R-0173.md) |
-| R-0174 | task | in-progress | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
+| R-0174 | task | open | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
 | R-0175 | task | done | — | §5 | ✅ Two auth listeners — CONSOLIDATED (commit dc1d748) | [detail](./records/R-0175.md) |
 | R-0176 | task | open | — | §6 | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
 | R-0177 | task | open | — | §6 | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
@@ -322,7 +323,7 @@
 | R-0205 | task | done | — | §7a | The marker { pointId → cats } map is baked in page.tsx — zero client Firestore queries for avatars | [detail](./records/R-0205.md) |
 | R-0206 | task | done | — | §7a | On-demand path: POST /api/revalidate wired to every admin cat-write, so edits reflect without a redeploy | [detail](./records/R-0206.md) |
 | R-0207 | task | done | — | §7a | Resolved the page.tsx client-Web-SDK-on-server tech-debt (now Admin SDK). | [detail](./records/R-0207.md) |
-| R-0208 | task | in-progress | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
+| R-0208 | task | open | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
 | R-0209 | task | done | — | §7a | ✅ Carried follow-up — DONE 2026-06-30; the dead static-data export seam was removed | [detail](./records/R-0209.md) |
 | R-0210 | task | done | — | §8 | Privacy policy + terms content (Korean; PIPA) — done 2026-07-10 | [detail](./records/R-0210.md) |
 | R-0211 | task | done | — | §8 | Data-subject rights: account withdrawal/deletion (탈퇴) — done 2026-07-10 | [detail](./records/R-0211.md) |
@@ -338,7 +339,7 @@
 | R-0221 | task | done | — | §9 | Hard-coded map image path in the map host; source it from mountain config. | [detail](./records/R-0221.md) |
 | R-0222 | task | done | — | §9 | ✅ mountains.json vs permissions.json inconsistency — CLOSED by M5.4a (2026-07-23) | [detail](./records/R-0222.md) |
 | R-0223 | task | done | — | §9 | ✅ Theme wired through — CLOSED by M8 (a237e8b, 2026-07-25) | [detail](./records/R-0223.md) |
-| R-0224 | task | in-progress | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
+| R-0224 | task | open | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
 | R-0225 | task | done | — | §10 | Test stack bootstrapped (Vitest) — npm test / npm run test:smoke, first suite tests/smoke/smoke.test.ts | [detail](./records/R-0225.md) |
 | R-0226 | task | done | — | §10 | Playwright e2e harness + CI foundation landed (2026-07-11) — a hermetic Firebase Emulator Suite | [detail](./records/R-0226.md) |
 | R-0227 | task | done | — | §10 | All e2e spec suites written and green (2026-07-13 → 2026-07-15) — main-plan Phases 2–6 | [detail](./records/R-0227.md) |
@@ -442,12 +443,12 @@
 | R-0325 | task | done | — | §11 | 입양홍보 (/pages/adoption) — built 2026-06-26 as an 입양 가능 냥이 갤러리 (adoptable-cats gallery) | [detail](./records/R-0325.md) |
 | R-0326 | task | done | — | §11 | 동참 (/pages/contact) — end-to-end, DONE 2026-06-28 (Variant A) | [detail](./records/R-0326.md) |
 | R-0327 | task | done | — | §7a | 산냥이집냥이 — §7a Bake the Data Layer · Task List | [detail](../docs/planning/completed/7a-bake-data-layer-tasks.md) |
-| R-0328 | task | in-progress | — | — | Plan — 입양홍보 posts + per-cat 입양정보 | [detail](../docs/planning/completed/adoption-promotion-and-cat-adoption-info-plan.md) |
+| R-0328 | task | deferred | — | — | Plan — 입양홍보 posts + per-cat 입양정보 | [detail](../docs/planning/completed/adoption-promotion-and-cat-adoption-info-plan.md) |
 | R-0329 | task | done | — | — | 집사게시판 미디어 분리 · 집사톡 작성기 개선 · 마운틴별 재생목록 — Plan — 20260727 | [detail](../docs/planning/completed/butler-media-separation-plan-20260727.md) |
 | R-0330 | task | done | — | — | Complexity-Retirement Assessment — 20260716 | [detail](../docs/planning/completed/complexity-retirement-assessment-20260716.md) |
 | R-0331 | task | done | — | — | Dead-code Removal Assessment — 20260711 | [detail](../docs/planning/completed/dead-code-removal-assessment-20260711.md) |
 | R-0332 | task | done | — | §7 | Deployment Cleanup Plan — Vercel-only | [detail](../docs/planning/completed/deployment-cleanup-plan.md) |
-| R-0333 | task | in-progress | — | §4 | Plan — 급식소 관리 (feeding-station points) admin CMS | [detail](../docs/planning/completed/feeding-station-points-admin-cms-plan.md) |
+| R-0333 | task | deferred | — | §4 | Plan — 급식소 관리 (feeding-station points) admin CMS | [detail](../docs/planning/completed/feeding-station-points-admin-cms-plan.md) |
 | R-0334 | task | done | — | — | Firebase read-access inventory (Client SDK vs Admin SDK) | [detail](../docs/planning/completed/firebase-read-access-inventory.md) |
 | R-0335 | task | done | — | — | Firebase SDK usage inventory (Client SDK vs Admin SDK) | [detail](../docs/planning/completed/firebase-sdk-usage-inventory.md) |
 | R-0336 | task | done | — | §10p | Member media upload on 집사톡 — narrow `upload-own-*` permissions — plan | [detail](../docs/planning/completed/member-media-upload-permissions-20260803.md) |
@@ -567,3 +568,4 @@
 | R-0450 | task | open | — | — | Make the pre-commit hook verify rather than repair, and format on save instead | [detail](./records/R-0450.md) |
 | R-0451 | task | open | — | — | Replace next lint with ESLint directly, and resolve the two competing ESLint configs | [detail](./records/R-0451.md) |
 | R-0452 | task | open | — | — | Decide whether ESLint warnings should fail the build, and answer the nine that exist | [detail](./records/R-0452.md) |
+| R-0453 | decision | done | adopted | — | Five rev-1 rows edited in place, so in-progress can be made to require a note | [detail](./records/R-0453.md) |
