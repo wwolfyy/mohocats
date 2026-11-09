@@ -1,22 +1,22 @@
 # Work registry
 
-> ⚠️ **Generated file — do not edit.** Regenerate with `node work_tracking/scripts/build.js`.
+> ⚠️ **Generated file — do not edit.** Regenerate with `jtrek build`.
 >
 > The source of truth is [`registry.ndjson`](./registry.ndjson); this is the current
 > revision of every record, rendered for humans and pull-request review. To change
-> anything here, run `checkout.js`, edit `work.json`, then `checkin.js`. See
-> [SCHEMA.md](./SCHEMA.md).
+> anything here, run `jtrek checkout`, edit `work.json`, then `jtrek checkin`.
 
 ## Summary
 
-| type | open | in-progress | deferred | done | abandoned | total |
-| --- | --- | --- | --- | --- | --- | --- |
-| task | 41 | 0 | 12 | 185 | 0 | **238** |
-| bug | 1 | 0 | 0 | 52 | 0 | **53** |
-| change | 0 | 0 | 0 | 93 | 0 | **93** |
-| decision | 0 | 0 | 1 | 53 | 8 | **62** |
-| question | 7 | 0 | 0 | 0 | 0 | **7** |
-| **total** | **49** | **0** | **13** | **383** | **8** | **453** |
+| type | open | in-progress | planned | deferred | done | abandoned | total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| task | 41 | 0 | 0 | 12 | 185 | 0 | **238** |
+| bug | 1 | 0 | 0 | 0 | 52 | 0 | **53** |
+| change | 0 | 0 | 0 | 0 | 93 | 0 | **93** |
+| decision | 0 | 0 | 0 | 1 | 53 | 8 | **62** |
+| question | 7 | 0 | 0 | 0 | 0 | 0 | **7** |
+| requirement | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
+| **total** | **49** | **0** | **0** | **13** | **383** | **8** | **453** |
 
 ## Open work
 
@@ -111,6 +111,10 @@
 - **R-0343** [done] Color token centralization — plan — 20260805 — _(2/2 children done)_
   - R-0322 [done] U6 (plan Phase 4) — hygiene. All three sites resolved.
   - R-0323 [done] U7 (plan Phase 5) — the design.md audit D5 opened, deliberately UNSIZED
+
+## Requirements in force, by feature
+
+_No requirement is in force._
 
 ## All records
 
