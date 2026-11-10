@@ -14,8 +14,8 @@
 > | `B3` | `R-0143` | `task` · **done** — it was struck through here          |
 > | `Q1` | `R-0144` | **`question`** · open — not a task until it is answered |
 >
-> - **Read them:** [`work_tracking/registry.md`](../../work_tracking/registry.md), which links
->   each record to its full prose in `work_tracking/records/R-XXXX.md`, carried over verbatim.
+> - **Read them:** [`jtrek/registry.md`](../../jtrek/registry.md), which links each record to its
+>   full prose in `jtrek/records/R-XXXX.md`, carried over verbatim.
 > - **The originals:** `git show 4484234:docs/planning/BACKLOG.md`.
 >
 > ⚠️ **The four open items were re-verified against the code on 2026-08-09 before being
@@ -32,13 +32,14 @@
 > mode the old rule existed to police.
 >
 > ```bash
-> node work_tracking/scripts/checkout.js --query "status = 'open'"
-> node work_tracking/scripts/checkin.js
-> node work_tracking/scripts/build.js
+> jtrek query --query "status = 'open'"
+> jtrek checkout --new
+> jtrek checkin
+> jtrek build
 > ```
 >
-> See [`work_tracking/SCHEMA.md`](../../work_tracking/SCHEMA.md) §4 for what each `type` means.
+> See [`jtrek/docs/schema.md`](../../jtrek/docs/schema.md) for what each `type` means.
 >
-> 📌 This stub exists because `CLAUDE.md` still points here; it is removed in Phase 5 of the
-> [migration plan](../../work_tracking/work-tracking-migration-plan-20260808.md), which
-> rewrites those orientation bullets.
+> 📌 This stub exists because `CLAUDE.md` still points here. Phase 5 of the
+> [migration plan](../../docs/archive/work_tracking/work-tracking-migration-plan-20260808.md),
+> which is archived, was to remove it.

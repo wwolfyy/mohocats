@@ -23,7 +23,7 @@
 > `config/mountains/mountains.json` + `config/permissions.json` (per-mountain config) ·
 > `src/lib/tenant.ts` (Host→tenant resolution) · `src/utils/config.ts` (config accessors) ·
 > [`docs/codebase/multi-tenant-config.md`](../../codebase/multi-tenant-config.md) (the model) ·
-> [`docs/planning/PROJECT_PLAN.md`](../../../work_tracking/PROJECT_PLAN.md) §9.
+> the section `multi-tenant` of [`jtrek/jtrek_plan.md`](../../../jtrek/jtrek_plan.md).
 
 ---
 
@@ -210,4 +210,4 @@ Browse the tenant (subdomain once DNS is live, or `/<id>` before then):
 
 _Two-tenant isolation is continuously proven by the `manisan` stub + the
 `tests/e2e/**/tenant-isolation.spec.ts` suites. When a real second mountain is provisioned,
-update PROJECT_PLAN §9 and link back here from [`README.md`](./README.md)._
+update the section `multi-tenant` of [`jtrek/jtrek_plan.md`](../../../jtrek/jtrek_plan.md) and link back here from [`README.md`](./README.md)._

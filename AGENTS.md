@@ -6,17 +6,14 @@
 
 ## First action in a new session
 
-**Read [`work_tracking/HANDOFF.md`](./work_tracking/HANDOFF.md).** It is short by design and it
-says what is in flight, what needs the owner, and where the branch stands. **Do this without
-being asked** — the owner should not have to say "pick up the hand-off" at the start of every
-session. Then, if you are about to do work:
+**Run `jtrek start` and follow
+[`jtrek/docs/opening-a-session.md`](./jtrek/docs/opening-a-session.md), without being asked.**
+The owner should not have to say "pick up the hand-off" at the start of every session. The
+command reads the store, the hand-off in [`jtrek/jtrek_handoff.md`](./jtrek/jtrek_handoff.md)
+and the plan, and it ends with a recommendation that the owner answers. Nothing is checked out
+until the owner has chosen.
 
-```bash
-node work_tracking/scripts/checkout.js --query "status = 'open'" --out /tmp/open.json
-```
-
-Everything below is orientation you can read on demand. The hand-off is the part that changes
-between sessions, so it is the part you cannot skip.
+Everything below is orientation to read on demand.
 
 ## Project Overview
 
@@ -36,78 +33,37 @@ written to. [**§B — Reference**](#b--reference) is what the codebase already 
 It is read. **If you are about to write something down, it belongs in §A** unless it is a
 durable explanation of how the system works.
 
-> ⏸️ **Application work is still PAUSED** (owner, 2026-08-08) while the work-tracking
-> restructure finishes. **`work_tracking/HANDOFF.md` says what remains** — one record. Removing
+> ⏸️ **Application work is still PAUSED** (owner, 2026-08-08). The record `R-0426` un-pauses it,
+> and it waits on the owner, because the workstream that follows has not been named. Removing
 > this notice is that record's job, not a side effect of some other change.
 
 ---
 
 ### A — Tracking work
 
-Everything lives in `work_tracking/`, **one record per item**.
+**Work is tracked with jtrek in [`jtrek/`](./jtrek), one record per item.** A bug fixed, a change
+made, a decision reached, a new task and an owner question are each one record, and its `type`
+field says which. The section "Tracking work — jtrek" at the end of this file states the loop and
+the four rules. `jtrek agent install` generates that section, so it is not edited by hand. The
+rules are explained in [`jtrek/docs/rules.md`](./jtrek/docs/rules.md), and what a record is, field
+by field, is in [`jtrek/docs/schema.md`](./jtrek/docs/schema.md). This section adds only what is
+particular to this project.
 
-**Start at [`work_tracking/HANDOFF.md`](./work_tracking/HANDOFF.md)** — current state and what
-is in flight, deliberately short — then query the registry. A bug fixed, a change made, a
-decision reached, a new task, an owner question: **each is one record**, distinguished by a
-`type` field rather than by which file it lives in.
-
-```bash
-node work_tracking/scripts/checkout.js --query "status = 'open'"   # what needs doing
-node work_tracking/scripts/checkout.js --new                       # start a record
-#   edit work_tracking/work.json — type: bug | change | task | decision | question
-#   long prose goes in work_tracking/records/R-XXXX.md, never in the row
-node work_tracking/scripts/checkin.js
-node work_tracking/scripts/build.js                                # regenerates registry.md
-```
-
-**Four rules bind here. They are the four that fail _silently_** — nothing refuses you, and the
-result looks fine:
-
-- **R1 — that loop is the only write path.** Every change to the store is
-  `checkout → edit work.json → checkin → build`. ⚠️ **`registry.ndjson` is written by `checkin.js`
-  and by nothing else — never hand-edit it**, and correct a mistake with the **next revision**
-  rather than by editing the line that was wrong. A brand-new item goes through the same loop —
-  `checkout.js --new` opens an empty `work.json` to add to. Having nothing checked out is normal,
-  not a reason to write a row by hand.
-- **R2 — finish the work, _then_ check in.** A record has two parts: its **row** in
-  `registry.ndjson`, which `checkin.js` versions, and its **prose file** `records/R-XXXX.md`, which
-  nothing versions. Check in while the prose is still changing, and the row keeps claiming a
-  revision whose text has since moved on, with nothing in the store recording that it did. A
-  substantive correction afterwards is a **new revision with a `note`**, not a silent edit.
-- **R3 — never `grep` the store; query it.** It is append-only and JSON-escaped, so grep
-  over-counts superseded revisions and misses escaped text — wrong in both directions, and it
-  returns a plausible number either way. Use `checkout.js --query`, and pass `--out /tmp/x.json`
-  when you are only looking, or the query overwrites a checkout you have open.
-- **R4 — the record goes in the same change as the work.** Not before (that is R2), and not
-  after: **a diff records what changed, never what you decided not to do**, so a record
-  reconstructed later has already lost the abandoned approach and the premise that turned out
-  false. Work that no existing record asked for still gets a record — "nothing was open for it" is
-  not an exemption, and it does not matter who noticed. A finding you are _not_ going to act on
-  gets one too, with `status: open`. A query returns **rows**; it never returns the prose inside a
-  record's body. So a finding written into the body of whatever record you had open is not findable
-  by any query, and `--query "status = 'open'"` is what the next session runs.
-
-**Why each holds is [`WORKFLOW.md`](./work_tracking/WORKFLOW.md) §2, §5 — do not restate it here.**
-One rule, one statement, one expansion: a copy in two files drifts, and `R-0440` went stale inside a
-day when its prose named a file the content had moved out of.
-
-**This list is not every rule, deliberately.** A rule the tooling **refuses** (check-in rejects a
-`split_from` you did not check out, and the error says what to do) or one you cannot meet without
-already reading its section (merge-conflict recovery) lives in `WORKFLOW.md` beside its
-explanation. Only the silent ones are here, because those are the ones nothing else will tell you
-about.
-
-- **[`work_tracking/WORKFLOW.md`](./work_tracking/WORKFLOW.md)** — how to operate the store: the
-  loop in full, looking things up, `work.json` and its stamp, merge-conflict recovery, and why
-  grep is wrong about the store. Read it before your first check-in.
-- **[`work_tracking/SCHEMA.md`](./work_tracking/SCHEMA.md)** — what the store **is**: every field,
-  the relationships, the views, and what the schema cannot enforce.
-- **[`work_tracking/registry.md`](./work_tracking/registry.md)** — the human view: open work,
-  parked work with its reason, every record. ⚠️ **Generated — never hand-edit it.** CI fails if
-  it does not equal `build(registry.ndjson)`.
-- **[`work_tracking/PROJECT_PLAN.md`](./work_tracking/PROJECT_PLAN.md)** — cross-workstream
-  prose and the §-numbered sections records point back at. Its snapshot table is an **index**:
-  status plus where to read more, never the narrative itself.
+- **[`jtrek/registry.md`](./jtrek/registry.md)** is the view for people: open work, parked work
+  with its reason, and every record. ⚠️ **It is generated, so it is never edited by hand.** CI
+  fails if it does not equal the store.
+- **[`jtrek/jtrek_plan.md`](./jtrek/jtrek_plan.md)** holds the prose that crosses workstreams, and
+  the sections that records name in their `plan` field. Each section is named by a slug, such as
+  `mobile-ux`, which begins its heading. Its snapshot table is an index of status and of where to
+  read more, rather than the narrative itself.
+- **The store lived in `work_tracking/` until it moved to `jtrek/` on 2026-11-09.** The old
+  scripts, tests, schema, `SCHEMA.md`, `WORKFLOW.md`, `HANDOFF.md` and the `/handoff` skill are
+  kept unchanged in [`docs/archive/work_tracking/`](./docs/archive/work_tracking). Records written
+  before the move still name those paths, the old commands such as
+  `node work_tracking/scripts/checkout.js`, and plan sections by number, such as `§10d`. The store
+  is append-only, so those records keep the old names.
+- **The size budgets of the old tooling were archived with it**, and nothing enforces them now.
+  A long narrative still belongs in a record's prose file rather than in the hand-off.
 
 ⚠️ **Do not add entries to `log/DEBUG_LOG.md`, `log/FEATURE_MOD_LOG.md` or
 `docs/planning/BACKLOG.md`.** All three are **stubs** — their content is in the registry, and
@@ -115,16 +71,6 @@ each stub says so at the top. A bug fix is a record with `type: bug`; an intenti
 `type: change`; a deferred gap is `status: deferred` with its reason in `note`. **Nothing
 moves between files any more** — a status change is a field, so the old "move the item and
 delete its origin in the same change" rule no longer applies to anything.
-
-⚠️ **`work.json` is gitignored — never commit it**, and do not delete it after a check-in; it is
-the merge-conflict recovery file.
-
-**Living documents have size budgets** in
-[`work_tracking/size-policy.json`](./work_tracking/size-policy.json), and **CI fails** when one
-is exceeded — `node work_tracking/scripts/size-check.js --report` shows the room left. Budgets
-sit just above each file's real size, so growth needs someone to raise the number in a diff.
-That is allowed; doing it by accident is what stops. _(This is why a long narrative goes in a
-record and not in the hand-off.)_
 
 ---
 
@@ -161,12 +107,11 @@ What the codebase knows about itself. Check here before re-deriving context from
   one group of closely related ones).
 - **Ask before committing.** Make the edits, run the gates, summarize what's staged — then wait
   for a go-ahead before `git commit` (and before pushing). **Application gates:**
-  `npx tsc --noEmit` + `npm run test:smoke`. **If you touched `work_tracking/` or any document
-  it governs, also run:** `node work_tracking/tests/run.js`,
-  `node work_tracking/scripts/build.js --check`, `node work_tracking/scripts/size-check.js`, and
-  `node work_tracking/scripts/link-check.js`. **`link-check.js` covers every tracked `.md` in
-  the repo, not only `work_tracking/`** — so run it after any documentation change that moves a
-  file or adds a link. The record for the work goes in the **same** change — see §A.
+  `npx tsc --noEmit` + `npm run test:smoke`. **jtrek's three gates run before every
+  `jtrek checkin`:** `jtrek check`, `jtrek build --check` and `jtrek agent --check`. The old
+  `link-check.js` checked the links in every tracked `.md` file, and it was archived with no
+  replacement, so a change that moves a file has its links checked by hand. The record for the
+  work goes in the **same** change, as §A says.
 - **Error handling (per the repo owner's global conventions):** `try/catch` that **logs and
   re-raises** — never silently swallow errors or add fallbacks unless asked. Don't log
   secrets or PII.
@@ -309,8 +254,8 @@ What the codebase knows about itself. Check here before re-deriving context from
   is `type: change`. ⚠️ **Not `log/DEBUG_LOG.md` or `log/FEATURE_MOD_LOG.md`** — both are stubs
   now; see the orientation section above.
 - **Before you look for a prior sighting of a bug**, query the store rather than grepping the
-  logs: `checkout.js --query "type = 'bug'"` — per **R3** in §A above, which is where that rule is
-  stated and `WORKFLOW.md` §5 is where it is demonstrated.
+  logs, with `jtrek query --query "type = 'bug'"`. Rule R3 in the section "Tracking work — jtrek"
+  at the end of this file says why.
 
 ## Anti-Patterns to Avoid
 
@@ -319,3 +264,28 @@ What the codebase knows about itself. Check here before re-deriving context from
 - ❌ Hard-coded mountain configs (use the config system)
 - ❌ Reintroducing Cloud Run / Docker / Firebase Hosting / a Cloud Storage data path
 - ❌ English text in user-facing UI (Korean-first platform)
+
+<!-- jtrek:begin — generated by jtrek 0.2.2; edit jtrek's rules/, not this block -->
+
+## Tracking work — jtrek
+
+**jtrek tracks a project's work in the project's own repository.** It has three parts: an append-only store of records held under version control, a command line tool that is the only thing which writes to that store, and a set of generated instructions, session procedures and skills that teach an agent to use both.
+
+@jtrek/docs/rules.md
+
+**Work is tracked in [`jtrek`](jtrek) and the rules are in [`jtrek/docs/rules.md`](jtrek/docs/rules.md). Read that file before writing anything to the store.** The line above imports it for agents that support imports; if you cannot see its contents, open it.
+
+The loop is `jtrek query` → `jtrek checkout` → edit `work.json` → `jtrek checkin` → `jtrek build`. Four rules govern how it is used, and no code checks any of them, so they hold only while the agent reading them obeys them:
+
+- **R1** — jtrek writes the registry, and a person never does. ⚠️ **Never hand-edit `registry.ndjson`.** Fix a mistake by adding the next revision, rather than by editing the row that was wrong. To add an item while a checkout is already open, append it to `work.json`; you do not need to check in first. ⚠️ **A record that already EXISTS is never appended by hand** — check in the work in hand, then check that record out and write the new information into it.
+- **R2** — do not check in until the work is finished, prose file included. `jtrek checkin` writes a new version of the row, and nothing versions the prose file.
+- **R3** — read the store with `jtrek query`; never `grep` it. `jtrek query` reads and writes nothing; `jtrek checkout` takes the work.
+- **R4** — what you find gets its own row, in the same check-out/check-in loop as the work. Information that is not in a row cannot be found by `jtrek query`. A finding you are not going to act on is still a row. ⚠️ **`jtrek query` the whole store before writing a new row** — the records you have checked out are only some of them, and a duplicate can only be superseded, never removed.
+
+⚠️ **`work.json` is gitignored — never commit it, and do not delete it after a check-in.** ⚠️ **`registry.md` is generated** — run `jtrek build` and commit the result when a record changes.
+
+Opening a session: run `jtrek start` and follow [`jtrek/docs/opening-a-session.md`](jtrek/docs/opening-a-session.md) — decide what to work on from evidence, and take nothing until the owner has chosen. Closing a session: run `jtrek handoff` and follow [`jtrek/docs/closing-a-session.md`](jtrek/docs/closing-a-session.md). Stopping at the hard threshold: follow [`jtrek/docs/session.md`](jtrek/docs/session.md). ⚠️ **`in-progress` means a session ended with that record unfinished**, rather than a resting state for work in hand. What the work is for: [`jtrek/jtrek_plan.md`](jtrek/jtrek_plan.md), one section per `plan` value, progress derived from the records rather than written there. Writing or revising the plan: follow [`jtrek/docs/planning.md`](jtrek/docs/planning.md). Writing code: follow [`jtrek/docs/writing-code.md`](jtrek/docs/writing-code.md). A term that will not resolve: [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md) defines the terms these documents use, alphabetically, for looking up rather than reading through.
+
+**jtrek was called jtrack until 2026-10-29.** An older record may use `jtrack` for this tool, and a command it writes as `jtrack checkin` is run today as `jtrek checkin`. The flag `--from-jtrack` of `jtrek migrate` keeps the old name. The npm package called `jtrack` is an unrelated tool, so do not install it.
+
+<!-- jtrek:end -->

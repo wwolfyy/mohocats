@@ -10,10 +10,10 @@ deployed to **Vercel**.
 
 - **[`AGENTS.md`](./AGENTS.md)** (= `CLAUDE.md`) — the agent/contributor guide: architecture
   patterns, working agreements, anti-patterns. **Start here.**
-- **[`docs/handoff/HANDOFF.md`](./work_tracking/HANDOFF.md)** — current engineering state and
-  what's next. Read it first when picking work up.
-- **[`docs/planning/PROJECT_PLAN.md`](./work_tracking/PROJECT_PLAN.md)** — cross-workstream
-  status tracker · **[`BACKLOG.md`](./docs/planning/BACKLOG.md)** — known, non-urgent gaps.
+- **[`jtrek/`](./jtrek/)** holds the project's work, one record per item, tracked with jtrek.
+  [`jtrek/registry.md`](./jtrek/registry.md) lists every record, and
+  [`jtrek/jtrek_handoff.md`](./jtrek/jtrek_handoff.md) says where the work stands and what is next.
+  [`jtrek/jtrek_plan.md`](./jtrek/jtrek_plan.md) says what each workstream is for.
 - **[`docs/codebase/CODEBASE_OVERVIEW.md`](./docs/codebase/CODEBASE_OVERVIEW.md)** — per-domain
   deep dives (auth, permissions, services, API routes, admin, media, map, multi-tenant).
 - **[`docs/manuals/`](./docs/manuals/)** — operator manuals: the `/admin` CMS
@@ -64,7 +64,7 @@ Open [http://localhost:3000](http://localhost:3000). Copy [`.env.example`](./.en
 
 All data is read **live from Firestore** through the service layer. Cats are read server-side
 via the Admin SDK and baked into the home + adoption Server Components (ISR,
-`revalidate=3600`, with on-demand `revalidatePath` on admin edits — see PROJECT_PLAN §7a).
+`revalidate=3600`, with on-demand `revalidatePath` on admin edits — see the section `bake-data-layer` of [`jtrek/jtrek_plan.md`](./jtrek/jtrek_plan.md)).
 There is **no** static-data JSON export and **no** Cloud Storage data-serving path.
 
 ### Data update workflow

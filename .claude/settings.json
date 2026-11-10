@@ -12,7 +12,33 @@
       "WebSearch",
       "WebFetch(domain:support.anthropic.com)",
       "WebFetch(domain:support.claude.com)",
-      "Skill(claude-in-chrome)"      
+      "Skill(claude-in-chrome)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jtrek guard",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jtrek threshold",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   }
 }
