@@ -1,9 +1,8 @@
 ---
 name: jtrek-review-report
 description: Run the last stage of the review of a finished feature or plan section, in a fresh session of its own — take the review task, write the owner's report from the sections the earlier stages appended, opening with the merge danger and naming every stage that did not run, put it to the owner, and on the go-ahead close the review task and merge without squashing. Use when the owner starts this stage after the other stages of the review have finished or been skipped.
-argument-hint: '<feature slug> | section <plan slug>'
+argument-hint: "<feature slug> | section <plan slug>"
 ---
-
 # Review stage — the owner's report and the merge
 
 This procedure is the last of the four stages of the review that [`jtrek/docs/reviewing.md`](jtrek/docs/reviewing.md) sets up. Terms such as **feature** and **requirement** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md). Run as the Claude Code skill, the invocation names what is reviewed: `$ARGUMENTS`.

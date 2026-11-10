@@ -2,7 +2,6 @@
 name: jtrek-handoff
 description: Close a session by bringing the hand-off back to true — check the records in first, regenerate every figure that rots, delete what no longer describes where things stand, and run the gates. Use when the owner runs /jtrek-handoff or says "close the session", "update the hand-off", or "write up where we got to".
 ---
-
 # Hand-off — closing a session
 
 Bring `jtrek/jtrek_handoff.md` back to true at the end of a session.
@@ -43,12 +42,14 @@ jtrek handoff
 
 **Do not trust a number already written in the hand-off — including one written earlier in the same session.** Every figure below comes from `jtrek handoff`, which recomputes all of them on every run:
 
-| Figure in the hand-off           | Where it comes from                      |
-| -------------------------------- | ---------------------------------------- |
-| Open work, and its by-type split | `jtrek handoff` → **Open work**          |
-| What needs a person              | `jtrek handoff` → **Needs a person**     |
-| What is parked, and why          | `jtrek handoff` → **Parked**             |
-| Branch, and how far ahead        | `jtrek handoff` → **Where things stand** |
+
+| Figure in the hand-off           | Where it comes from                             |
+| -------------------------------- | ----------------------------------------------- |
+| Open work, and its by-type split | `jtrek handoff` → **Open work**                |
+| What needs a person              | `jtrek handoff` → **Needs a person**           |
+| What is parked, and why          | `jtrek handoff` → **Parked**                   |
+| Branch, and how far ahead        | `jtrek handoff` → **Where things stand**       |
+
 
 ⚠️ **A commit count written into the hand-off is always one short**, because the commit that adds the line is not yet made. Write the command that produces it instead, for the next session to run.
 
@@ -67,10 +68,10 @@ jtrek handoff
 ### "Start here" is a table, and the columns mean different things
 
 ```markdown
-| Pick up            | What it is                             | Background |
-| ------------------ | -------------------------------------- | ---------- |
-| `R-0063`           | make the parser reject an unknown flag | `R-0062`   |
-| `R-0025`, `R-0026` | both edit the same function            | —          |
+| Pick up  | What it is                            | Background |
+| -------- | ------------------------------------- | ---------- |
+| `R-0063` | make the parser reject an unknown flag | `R-0062`   |
+| `R-0025`, `R-0026` | both edit the same function  | —        |
 ```
 
 ⚠️ **`jtrek start` reads the first cell of each row and nothing else.** The other columns and any prose below the table are never offered as work, which is what lets a row name background without that background being picked up.
@@ -133,3 +134,4 @@ Add your project's own gates — type-checking, tests, a build, and so on. jtrek
 - [ ] The gates pass; `registry.md` rebuilt if records changed.
 - [ ] The owner was shown the work that names no feature, with its merge danger first.
 - [ ] Committed once the gates passed, unless the owner declined; **not** pushed.
+

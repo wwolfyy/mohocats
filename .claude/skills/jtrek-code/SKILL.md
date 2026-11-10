@@ -2,7 +2,6 @@
 name: jtrek-code
 description: Write code spec-driven and test-driven — agree the requirement first, write a test naming it and watch the test fail, write the code that passes it, and put the requirement in force only in the check-in that lands the passing test. Use when implementing a feature, fixing a bug or changing what the product does, before writing the code.
 ---
-
 # Code — writing it from the spec, test first
 
 This procedure says how code is written in a project whose work is tracked with jtrek. Terms such as **requirement**, **feature** and **spec** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md).
@@ -132,10 +131,10 @@ On a feature branch, check the record in and commit it once all of these pass, a
 
 Each of these means that code was written before its test or its requirement. Delete that code and begin again from step 2 or step 3.
 
-| The thought                                          | Why it is wrong                                                                    |
-| ---------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| The change is too simple to test.                    | Simple code also breaks, and the test takes little time to write.                  |
-| The test can be written afterwards.                  | A test written afterwards passes at once, which proves nothing.                    |
-| The behaviour was already tested by hand.            | A test by hand leaves no record, and it cannot be run again when the code changes. |
-| The code already written can be kept as a reference. | A test written with the code in view tests that code rather than the requirement.  |
-| The requirement can be written once the code works.  | The behaviour would then be decided by the code rather than agreed by the owner.   |
+| The thought | Why it is wrong |
+| ----------- | --------------- |
+| The change is too simple to test. | Simple code also breaks, and the test takes little time to write. |
+| The test can be written afterwards. | A test written afterwards passes at once, which proves nothing. |
+| The behaviour was already tested by hand. | A test by hand leaves no record, and it cannot be run again when the code changes. |
+| The code already written can be kept as a reference. | A test written with the code in view tests that code rather than the requirement. |
+| The requirement can be written once the code works. | The behaviour would then be decided by the code rather than agreed by the owner. |

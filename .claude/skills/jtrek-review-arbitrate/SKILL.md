@@ -1,9 +1,8 @@
 ---
 name: jtrek-review-arbitrate
 description: Run the arbitration stage of the review of a finished feature or plan section, in a fresh session of its own — take the stage's task, check each cross-family finding against the code a batch at a time and give it a verdict, confirmed, uncertain or disputed, without removing any, add each verdict to the finding's record, and append what the stage did to the review task. Use when the owner starts this stage after the cross-family stage has recorded its findings.
-argument-hint: '<feature slug> | section <plan slug>'
+argument-hint: "<feature slug> | section <plan slug>"
 ---
-
 # Review stage — the arbitration of the findings
 
 This procedure is the third of the four stages of the review that [`jtrek/docs/reviewing.md`](jtrek/docs/reviewing.md) sets up. Terms such as **feature** and **requirement** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md). Run as the Claude Code skill, the invocation names what is reviewed: `$ARGUMENTS`.

@@ -1,9 +1,8 @@
 ---
 name: jtrek-review-refactor
 description: Run the refactoring stage of the review of a finished feature or plan section, in a fresh session of its own — take the stage's task, refactor the change against the coding standards with one commit per refactoring, run the tests and the gates with one second attempt, and append what the stage did to the review task. Use when the owner starts this stage after /jtrek-review has set the review up.
-argument-hint: '<feature slug> | section <plan slug>'
+argument-hint: "<feature slug> | section <plan slug>"
 ---
-
 # Review stage — the refactoring review
 
 This procedure is the first of the four stages of the review that [`jtrek/docs/reviewing.md`](jtrek/docs/reviewing.md) sets up. Terms such as **feature** and **requirement** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md). Run as the Claude Code skill, the invocation names what is reviewed: `$ARGUMENTS`.

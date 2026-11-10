@@ -1,9 +1,8 @@
 ---
 name: jtrek-review-cross
 description: Run the cross-family stage of the review of a finished feature or plan section, in a fresh session of its own — take the stage's task, start an agent from another family of models with jtrek cross-review, record every finding it reports as a record of its own, and append what the stage did to the review task. Use when the owner starts this stage after the refactoring stage has finished or been skipped.
-argument-hint: '<feature slug> | section <plan slug>'
+argument-hint: "<feature slug> | section <plan slug>"
 ---
-
 # Review stage — the cross-family review
 
 This procedure is the second of the four stages of the review that [`jtrek/docs/reviewing.md`](jtrek/docs/reviewing.md) sets up. Terms such as **feature** and **requirement** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md). Run as the Claude Code skill, the invocation names what is reviewed: `$ARGUMENTS`. The command this stage runs is `jtrek cross-review`.
@@ -31,17 +30,7 @@ Start it with `jtrek cross-review --feature <slug>`, or with `jtrek cross-review
 ⚠️ **With the agent `agy`, the review produces a report only if `agy`'s settings allow the five commands the reviewer may run.** `jtrek cross-review` starts `agy` without a terminal, so `agy` cannot ask for permission, and it refuses every command its settings do not allow. A refused command ends the whole review with an empty response, and the command then fails with "The reviewer 'agy' returned an empty response". The rules are read from `permissions.allow` in `~/.gemini/antigravity-cli/settings.json`, which is not the settings file of Gemini CLI, and they must hold these five entries:
 
 ```json
-{
-  "permissions": {
-    "allow": [
-      "command(ls)",
-      "command(cat)",
-      "command(grep)",
-      "command(jtrek query)",
-      "command(jtrek history)"
-    ]
-  }
-}
+{ "permissions": { "allow": ["command(ls)", "command(cat)", "command(grep)", "command(jtrek query)", "command(jtrek history)"] } }
 ```
 
 `agy` has no option that passes settings for one run, so these rules apply to every use of `agy` on the machine. Do not add a rule for `git`. The commands `git diff`, `git log` and `git show` accept `--output=<file>` and write that file, so allowing `git` would let the reviewer write. Ask the owner before changing that file, because it belongs to the owner's machine rather than to the project.

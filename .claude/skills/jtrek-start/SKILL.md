@@ -2,7 +2,6 @@
 name: jtrek-start
 description: Open a session by deciding what to work on from evidence — report the blockers, rank the candidates with the source each came from, and check nothing out until the owner has chosen. Use when the owner runs /jtrek-start or says "what should I work on", "pick up where we left off", or at the beginning of a session.
 ---
-
 # Start — opening a session
 
 This procedure decides what a session works on, using the store, the hand-off and the plan together rather than whichever of them the agent happened to read first.
@@ -76,11 +75,13 @@ Read the plan section printed beside a candidate before choosing it. [`jtrek/jtr
 
 Each source is authoritative for some types of information but not for others, and the table below shows which. A conflict between them is reported as a conflict rather than settled by preferring one source silently.
 
-| Source                                             | Authoritative for                                         | Never for                   |
-| -------------------------------------------------- | --------------------------------------------------------- | --------------------------- |
-| the store                                          | status, content, what exists                              | environment, intent         |
+
+| Source                                 | Authoritative for                                         | Never for                   |
+| -------------------------------------- | --------------------------------------------------------- | --------------------------- |
+| the store                              | status, content, what exists                              | environment, intent         |
 | [`jtrek/jtrek_handoff.md`](jtrek/jtrek_handoff.md) | environment state, and what the last session planned next | any record's status         |
-| [`jtrek/jtrek_plan.md`](jtrek/jtrek_plan.md)       | what a section is _for_                                   | progress, by its own design |
+| [`jtrek/jtrek_plan.md`](jtrek/jtrek_plan.md)         | what a section is *for*                                   | progress, by its own design |
+
 
 The case this table exists for is a hand-off naming a record the store has already closed. The store wins on status, so the record stays closed and the hand-off is out of date. Say so in the report, because the next session inherits that hand-off and would otherwise read it the same way.
 
@@ -113,3 +114,4 @@ If the chosen record is a planning task, whose prose file names `/jtrek-plan`, t
 - [ ] Selecting nothing was offered as a real option.
 - [ ] Nothing was checked out until the owner chose.
 - [ ] A record of a feature was checked out on that feature's branch.
+

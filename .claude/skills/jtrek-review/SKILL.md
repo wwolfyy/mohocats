@@ -1,9 +1,8 @@
 ---
 name: jtrek-review
 description: Set up the review of a finished feature or plan section before it merges — establish what is reviewed, open a review task and a task for each stage the owner does not skip, and end the session, so that each stage then runs in a fresh session of its own. Use when the owner says a feature or a plan section is finished, or runs /jtrek-review with a feature's slug or "section" and a plan section's slug.
-argument-hint: '<feature slug> | section <plan slug> [--skip refactor,cross,arbitrate]'
+argument-hint: "<feature slug> | section <plan slug> [--skip refactor,cross,arbitrate]"
 ---
-
 # Review — a finished feature or plan section, before it merges
 
 This procedure sets up the review of a finished **feature**, or of a finished plan section, before it merges into the main branch. Terms such as **feature**, **feature branch** and **requirement** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md). Run as the Claude Code skill, the invocation names what is reviewed and which stages are skipped: `$ARGUMENTS`.

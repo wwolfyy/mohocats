@@ -10,6 +10,11 @@ node_modules/
 # it would break that audit trail. The jtrek check markdown group checks the rest.
 jtrek/
 
+# The Claude Code skills and rules that jtrek agent install generates. jtrek agent --check
+# compares them byte for byte with the installed jtrek, so prettier's reformatting fails it.
+.claude/skills/jtrek-*/
+.claude/rules/jtrek.md
+
 # The archived tooling that the jtrek store replaced, kept as it was.
 docs/archive/work_tracking/
 

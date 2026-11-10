@@ -2,7 +2,6 @@
 name: jtrek-plan
 description: Write or revise the project's plan by interviewing the owner, and record what the interview settles through the normal checkout and check-in loop once the owner agrees. Use when the session's chosen task is a planning task, when the owner runs /jtrek-plan with --draft or --edit, or says "plan this", "write the plan", "revise the plan" or "grill me on this".
 ---
-
 # Plan — writing the plan and recording what it settles
 
 This procedure interviews the owner, writes the project's plan, [`jtrek/jtrek_plan.md`](jtrek/jtrek_plan.md), its spec, [`jtrek/jtrek_spec.md`](jtrek/jtrek_spec.md), and its architecture document, [`jtrek/jtrek_architecture.md`](jtrek/jtrek_architecture.md), and records what the interview settles. Terms such as **planning task** are defined in [`jtrek/docs/glossary.md`](jtrek/docs/glossary.md).
@@ -20,12 +19,12 @@ The owner names the mode when invoking the procedure. If none is named, ask.
 - **`--draft`** interviews the owner and writes the plan's preamble and its sections, and the spec. It is for a project whose plan is still the starting template, and for a **brownfield** project whose plan lacks the shape described in the next part.
 - **`--edit <scope>`** is bounded planning, where the scope names a section, a feature or a record. The table below says which steps each kind of change runs.
 
-| Kind of change                                                     | Steps it runs                                                                                                                |
-| ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| A new section is added.                                            | All of Steps 1 to 5 run, and the interview covers the section's purpose, approach, ruled-out options and "done when".        |
-| A section's purpose changes.                                       | All steps run. The changed section is a new section with a new slug, and its records move to it as Step 4 describes.         |
-| A new feature or a change of scope is planned.                     | All steps run. The interview covers only the scope named, and Step 2 finds every section and record the change makes untrue. |
-| One record is revised or added inside a section's existing intent. | This procedure does not run, because the change is an ordinary revision in a development session.                            |
+| Kind of change | Steps it runs |
+| --- | --- |
+| A new section is added. | All of Steps 1 to 5 run, and the interview covers the section's purpose, approach, ruled-out options and "done when". |
+| A section's purpose changes. | All steps run. The changed section is a new section with a new slug, and its records move to it as Step 4 describes. |
+| A new feature or a change of scope is planned. | All steps run. The interview covers only the scope named, and Step 2 finds every section and record the change makes untrue. |
+| One record is revised or added inside a section's existing intent. | This procedure does not run, because the change is an ordinary revision in a development session. |
 
 Exporting records to an outside tracker is not supported.
 
