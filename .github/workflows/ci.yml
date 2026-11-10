@@ -32,19 +32,21 @@ jobs:
       - name: Unit + smoke tests
         run: npm test
 
-  # Work registry (work_tracking/). Four gates: the store must load without a constraint
-  # error, registry.md must equal build(registry.ndjson) — a hand-edited or unrebuilt
-  # registry.md is caught here rather than drifting silently — the living documents must
-  # stay inside the budgets in work_tracking/size-policy.json, and every relative markdown
-  # link must resolve.
+  # The jtrek store in jtrek/. The job runs jtrek's three gates with the release that the
+  # project pins. jtrek check verifies that every row carries the hash its contents and its
+  # place in the file produce, that every reference resolves, and that the plan and the
+  # store's prose are sound. jtrek build --check verifies that registry.md and the spec equal
+  # the store. jtrek agent --check verifies that the generated agent instructions equal the
+  # pinned release.
   #
-  # The size gate is here rather than written down as a rule because a rule is what failed:
-  # docs/handoff/archive/ already held 34 files, so the archive mechanism was never missing,
-  # it just stopped being applied and HANDOFF.md regrew to 3,396 lines (R-0424).
+  # jtrek check runs without --since, so its history group compares the registry against the
+  # last commit only. A range such as --since origin/dev would fail on every branch that spans
+  # the commit in which jtrek migrate rebuilt the registry on 2026-11-10, because that
+  # rebuild rewrote every line. The chain group catches an edited or moved row in either case.
   #
-  # Deliberately independent of the app: no `npm ci` (this tooling has zero dependencies)
-  # and no `needs:`, so it reports even when the app build is red. Node 24 rather than the
-  # 20 the other jobs use, because node:sqlite does not exist on 20.
+  # The job is independent of the app: it runs no npm ci and has no needs:, so it reports even
+  # when the app build is red. It uses Node 24 rather than the 20 the other jobs use, because
+  # jtrek needs node:sqlite, which Node 20 does not have.
   work-tracking:
     runs-on: ubuntu-latest
     steps:
@@ -52,17 +54,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Tooling tests
-        run: node work_tracking/tests/run.js
-      - name: registry.md matches registry.ndjson
-        run: node work_tracking/scripts/build.js --check
-      - name: Living documents are within budget
-        run: node work_tracking/scripts/size-check.js --report
-      # Turned on only after the 193 pre-existing breakages were dealt with (R-0437) — a gate
-      # that is red on the day it lands teaches everyone to ignore it. The script names its
-      # two exempt trees and why they are exempt.
-      - name: Relative markdown links resolve
-        run: node work_tracking/scripts/link-check.js --report
+      - name: Install jtrek
+        run: npm install -g "github:wwolfyy/jtrek#v0.2.2"
+      - name: The store's history and references are sound
+        run: jtrek check
+      - name: registry.md and the spec equal the store
+        run: jtrek build --check
+      - name: The agent instructions equal the installed jtrek
+        run: jtrek agent --check
 
   # Emulator-backed Firestore security-rules tests (mountain-aware role model, M5.2).
   # The default `npm test` excludes tests/rules/** (they need the emulator), so this
