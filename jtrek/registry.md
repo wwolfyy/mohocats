@@ -10,13 +10,13 @@
 
 | type | open | in-progress | planned | deferred | done | abandoned | total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| task | 41 | 0 | 0 | 12 | 185 | 0 | **238** |
+| task | 41 | 0 | 0 | 12 | 186 | 0 | **239** |
 | bug | 1 | 0 | 0 | 0 | 52 | 0 | **53** |
 | change | 0 | 0 | 0 | 0 | 93 | 0 | **93** |
 | decision | 0 | 0 | 0 | 1 | 53 | 8 | **62** |
 | question | 7 | 0 | 0 | 0 | 0 | 0 | **7** |
 | requirement | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
-| **total** | **49** | **0** | **0** | **13** | **383** | **8** | **453** |
+| **total** | **49** | **0** | **0** | **13** | **384** | **8** | **454** |
 
 ## Open work
 
@@ -573,3 +573,4 @@ _No requirement is in force._
 | R-0451 | task | open | — | — | Replace next lint with ESLint directly, and resolve the two competing ESLint configs | [detail](./records/R-0451.md) |
 | R-0452 | task | open | — | — | Decide whether ESLint warnings should fail the build, and answer the nine that exist | [detail](./records/R-0452.md) |
 | R-0453 | decision | done | adopted | — | Five rev-1 rows edited in place, so in-progress can be made to require a note | [detail](./records/R-0453.md) |
+| R-000454 | task | done | — | how-it-works | The work registry moved from the work_tracking scripts to jtrek | [detail](./records/R-000454.md) |

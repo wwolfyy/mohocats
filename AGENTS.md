@@ -61,7 +61,8 @@ particular to this project.
   kept unchanged in [`docs/archive/work_tracking/`](./docs/archive/work_tracking). Records written
   before the move still name those paths, the old commands such as
   `node work_tracking/scripts/checkout.js`, and plan sections by number, such as `§10d`. The store
-  is append-only, so those records keep the old names.
+  is append-only, so those records keep the old names. The prose file of `R-000454`,
+  [`jtrek/records/R-000454.md`](./jtrek/records/R-000454.md), maps each old name to its new one.
 - **The size budgets of the old tooling were archived with it**, and nothing enforces them now.
   A long narrative still belongs in a record's prose file rather than in the hand-off.
 
