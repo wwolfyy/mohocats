@@ -25,28 +25,28 @@
 | R-0140 | task | open | — | — | `view-analytics` is enforced by the rules and held by nobody | [detail](./records/R-0140.md) |
 | R-0142 | task | open | — | — | Two live login pages, and the one members get bounced to has no 집사등록 and no tests | [detail](./records/R-0142.md) |
 | R-0144 | question | open | — | — | Should the about page render `sections`? | [detail](./records/R-0144.md) |
-| R-0165 | task | open | — | §4 | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
-| R-0166 | task | open | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
-| R-0174 | task | open | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
-| R-0176 | task | open | — | §6 | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
-| R-0177 | task | open | — | §6 | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
-| R-0178 | task | open | — | §6 | Tables → cards — list views reflow to stacked cards or scrollable tables on narrow screens | [detail](./records/R-0178.md) |
-| R-0179 | task | open | — | §6 | Batch-tagging UIs (tag-images / tag-videos) — the grid + multi-select + CatSelectorModal flow on touch; or explicitly… | [detail](./records/R-0179.md) |
-| R-0180 | task | open | — | §6 | Forms on mobile — cat add/edit, announcement create, about-content editor: input sizing and modal fit | [detail](./records/R-0180.md) |
-| R-0181 | task | open | — | §6 | Inline-style layout makes responsive work harder — coordinate with §5's convention decision first | [detail](./records/R-0181.md) |
-| R-0189 | task | open | — | §7 | 📄 NEW workstream — per-page admin button spec sheets; the first, tag-videos, has shipped | [detail](./records/R-0189.md) |
-| R-0195 | task | open | — | §7 | Error handling — read paths swallow errors into []/null (silent degradation); align with the fail-loud convention | [detail](./records/R-0195.md) |
-| R-0196 | task | open | — | §7 | Structured logging — replace ad-hoc `console.*` with per-module loggers, and never log secrets | [detail](./records/R-0196.md) |
-| R-0202 | task | open | — | §7 | Request validation — no zod/schema at API boundaries. | [detail](./records/R-0202.md) |
-| R-0203 | task | open | — | §7 | Upload-on-edit for posts (shared media-upload util) | [detail](./records/R-0203.md) |
-| R-0208 | task | open | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
-| R-0215 | task | open | — | §8 | Verify Kakao scopes + document received fields (compliance-plan task 8). | [detail](./records/R-0215.md) |
-| R-0216 | task | open | — | §8 | Professional/legal review of the policy text + consent flows before scaling. | [detail](./records/R-0216.md) |
-| R-0217 | task | open | — | §8 | Security audit vs the PIPA safety-measures standard (compliance-plan task 7). | [detail](./records/R-0217.md) |
-| R-0224 | task | open | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
-| R-0246 | task | open | — | §10d | A CMS-controlled toggle for whether multiple upload is allowed | [detail](./records/R-0246.md) |
-| R-0253 | task | open | — | §10d | D3 — align the media-section order across composers (proposed, still not decided) | [detail](./records/R-0253.md) |
-| R-0324 | task | open | — | §10u | U8 — one browser confirmation of the /admin/* screens, which were never seen rendered | [detail](./records/R-0324.md) |
+| R-0165 | task | open | — | mobile-ux | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
+| R-0166 | task | open | — | mobile-ux | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
+| R-0174 | task | open | — | admin-cleanup | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
+| R-0176 | task | open | — | admin-mobile | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
+| R-0177 | task | open | — | admin-mobile | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
+| R-0178 | task | open | — | admin-mobile | Tables → cards — list views reflow to stacked cards or scrollable tables on narrow screens | [detail](./records/R-0178.md) |
+| R-0179 | task | open | — | admin-mobile | Batch-tagging UIs (tag-images / tag-videos) — the grid + multi-select + CatSelectorModal flow on touch; or explicitly… | [detail](./records/R-0179.md) |
+| R-0180 | task | open | — | admin-mobile | Forms on mobile — cat add/edit, announcement create, about-content editor: input sizing and modal fit | [detail](./records/R-0180.md) |
+| R-0181 | task | open | — | admin-mobile | Inline-style layout makes responsive work harder — coordinate with §5's convention decision first | [detail](./records/R-0181.md) |
+| R-0189 | task | open | — | tech-debt | 📄 NEW workstream — per-page admin button spec sheets; the first, tag-videos, has shipped | [detail](./records/R-0189.md) |
+| R-0195 | task | open | — | tech-debt | Error handling — read paths swallow errors into []/null (silent degradation); align with the fail-loud convention | [detail](./records/R-0195.md) |
+| R-0196 | task | open | — | tech-debt | Structured logging — replace ad-hoc `console.*` with per-module loggers, and never log secrets | [detail](./records/R-0196.md) |
+| R-0202 | task | open | — | tech-debt | Request validation — no zod/schema at API boundaries. | [detail](./records/R-0202.md) |
+| R-0203 | task | open | — | tech-debt | Upload-on-edit for posts (shared media-upload util) | [detail](./records/R-0203.md) |
+| R-0208 | task | open | — | bake-data-layer | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
+| R-0215 | task | open | — | compliance | Verify Kakao scopes + document received fields (compliance-plan task 8). | [detail](./records/R-0215.md) |
+| R-0216 | task | open | — | compliance | Professional/legal review of the policy text + consent flows before scaling. | [detail](./records/R-0216.md) |
+| R-0217 | task | open | — | compliance | Security audit vs the PIPA safety-measures standard (compliance-plan task 7). | [detail](./records/R-0217.md) |
+| R-0224 | task | open | — | multi-tenant | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
+| R-0246 | task | open | — | per-file-media | A CMS-controlled toggle for whether multiple upload is allowed | [detail](./records/R-0246.md) |
+| R-0253 | task | open | — | per-file-media | D3 — align the media-section order across composers (proposed, still not decided) | [detail](./records/R-0253.md) |
+| R-0324 | task | open | — | colour | U8 — one browser confirmation of the /admin/* screens, which were never seen rendered | [detail](./records/R-0324.md) |
 | R-0344 | task | open | — | — | Prerequisites for a real mountain #2 | [detail](../docs/planning/pending/mountain-2-prerequisites.md) |
 | R-0345 | task | open | — | — | Subdomain → path-based tenancy — execution plan — 20260728 | [detail](../docs/planning/pending/tenancy-path-migration-plan-20260728.md) |
 | R-0347 | bug | open | — | — | Signing out issues an unauthenticated Firestore permission read, and the catch swallows it | [detail](./records/R-0347.md) |
@@ -78,19 +78,19 @@
   - _Deferred: not a drop-in reuse of the existing uploader — the signed-url route must learn a target path (it hard-codes uploads/) and replacement semantics need deciding first._
 - **R-0141** — `npx eslint <file>` cannot resolve the shared config, so per-file linting is broken
   - _Deferred: every gate that blocks a merge still lints (next lint, and the pre-commit hook calls next lint --file), so only the ad-hoc per-file invocation is broken._
-- **R-0234** (§10) — Vercel Preview-URL read-only smoke (post-push; needs secrets).
+- **R-0234** (testing) — Vercel Preview-URL read-only smoke (post-push; needs secrets).
   - _Deferred — e2e Phase 8 (playwright-ci-plan.md §8), an explicitly-parked extension: needs Preview-URL secrets. Blocks nothing in the completed suite._
-- **R-0235** (§10) — WebKit project (iOS Safari) alongside the Chromium/mobile projects.
+- **R-0235** (testing) — WebKit project (iOS Safari) alongside the Chromium/mobile projects.
   - _Deferred — e2e Phase 8 (playwright-ci-plan.md §8), an explicitly-parked extension alongside the Chromium/mobile projects. Blocks nothing in the completed suite._
-- **R-0236** (§10) — Visual-regression screenshots (masked).
+- **R-0236** (testing) — Visual-regression screenshots (masked).
   - _Deferred — e2e Phase 8 (playwright-ci-plan.md §8), an explicitly-parked extension. Blocks nothing in the completed suite._
-- **R-0237** (§10) — Lighthouse CI / mobile perf budgets — belongs to the separate perf workstream
+- **R-0237** (testing) — Lighthouse CI / mobile perf budgets — belongs to the separate perf workstream
   - _Deferred — e2e Phase 8: belongs to the separate perf workstream (§4 perf item), not this suite._
-- **R-0238** (§10) — YouTube tagging admin flows (external API).
+- **R-0238** (testing) — YouTube tagging admin flows (external API).
   - _Deferred — e2e Phase 8 (playwright-ci-plan.md §8), an explicitly-parked extension: external API. Blocks nothing in the completed suite._
 - **R-0328** — Plan — 입양홍보 posts + per-cat 입양정보
   - _Still parked on the owner-owed rule deploy and browser verification. Status corrected from in-progress to deferred, which is what a named blocking condition means._
-- **R-0333** (§4) — Plan — 급식소 관리 (feeding-station points) admin CMS
+- **R-0333** (mobile-ux) — Plan — 급식소 관리 (feeding-station points) admin CMS
   - _Still parked on the owner-owed rule deploy. Status corrected from in-progress to deferred, which is what a named blocking condition means._
 - **R-0362** — 촬영일 is guessed from the filename when it should be read from the file's own metadata
   - _the owner deferred this explicitly on 2026-07-27 and does not want it picked up — restart only if the owner asks for it. Recorded to explain why 촬영일 comes out empty on an iPhone upload, not to schedule the work_
@@ -264,203 +264,203 @@ _No requirement is in force._
 | R-0142 | task | open | — | — | Two live login pages, and the one members get bounced to has no 집사등록 and no tests | [detail](./records/R-0142.md) |
 | R-0143 | task | done | — | — | `/api/revalidate` never refreshes 냥이들, so cat edits take up to an hour there | [detail](./records/R-0143.md) |
 | R-0144 | question | open | — | — | Should the about page render `sections`? | [detail](./records/R-0144.md) |
-| R-0145 | task | done | — | §4 | Mobile audit pass of the public pages at ≈360 / 390 / 414 px — home/map, about, 공지, FAQ, 동참, 입양홍보, albums, login | [detail](./records/R-0145.md) |
-| R-0146 | task | done | — | §4 | Navigation on mobile — frosted grouped nav + hamburger dropdown audited | [detail](./records/R-0146.md) |
-| R-0147 | task | done | — | §4 | Modals on mobile — shared ui/Modal verified (Lightbox + 고양이 선택 cat-picker) | [detail](./records/R-0147.md) |
-| R-0148 | task | done | — | §4 | Album grids on mobile — grid-cols-2 density and tile captions/chips legible; filter-bar reduction mobile-verified | [detail](./records/R-0148.md) |
-| R-0149 | task | done | — | §4 | Forms on mobile — login + contact verified: 16px inputs (no iOS auto-zoom), correct input types, single-column | [detail](./records/R-0149.md) |
-| R-0150 | task | done | — | §4 | Content pages on mobile — about / 공지 / FAQ / 입양홍보 / 동참: zero horizontal overflow at 390, no fixes needed | [detail](./records/R-0150.md) |
-| R-0151 | task | done | — | §4 | Map zoom / orientation / scroll — Pass 2 (2026-07-04), three owner-reported S22 bugs fixed | [detail](./records/R-0151.md) |
-| R-0152 | task | done | — | §4 | Map pinch-bounce pin loss — S22 (2026-07-05, DEBUG_LOG). ✅ S22-verified by owner. | [detail](./records/R-0152.md) |
-| R-0153 | task | done | — | §4 | Portrait-only mobile map + one-line landscape nav (2026-07-05, FEATURE_MOD_LOG). | [detail](./records/R-0153.md) |
-| R-0154 | task | done | — | §4 | Static clustering — durable fix for the recurring pin loss (2026-07-05, DEBUG_LOG). | [detail](./records/R-0154.md) |
-| R-0155 | task | done | — | §4 | Cleanup: npm uninstall leaflet.markercluster (2026-07-05) — dead dependency removed | [detail](./records/R-0155.md) |
-| R-0156 | task | done | — | §4 | Per-Point title-label side override (labelSide) — 2026-07-05, FEATURE_MOD_LOG. | [detail](./records/R-0156.md) |
-| R-0157 | task | done | — | §4 | 급식소 관리 (feeding-station points) admin CMS — 2026-07-05, `FEATURE_MOD_LOG` | [detail](./records/R-0157.md) |
-| R-0158 | task | done | — | §4 | Mobile lightbox pinch-to-zoom (2026-07-08, off-plan) — react-zoom-pan-pinch wraps the image on mobile only | [detail](./records/R-0158.md) |
-| R-0159 | task | done | — | §4 | Back button / swipe-back closes modals (2026-07-08, off-plan) — useModalLayer pushes a history entry on open | [detail](./records/R-0159.md) |
-| R-0160 | task | done | — | §4 | Page-wide UI scale reduction (2026-07-08–09, off-plan) | [detail](./records/R-0160.md) |
-| R-0161 | task | done | — | §4 | Map mobile quirks — DEVICE-OWED (remaining): cluster radius tuning, edge-clipping, spiderfy ergonomics | [detail](./records/R-0161.md) |
-| R-0162 | task | done | — | §4 | Map re-fit on resize — mobile; MapViewController re-fits and re-clamps min-zoom on resize | [detail](./records/R-0162.md) |
-| R-0163 | task | done | — | §4 | Touch-target sizing, hit areas, and hover-only affordances that do not exist on touch | [detail](./records/R-0163.md) |
-| R-0164 | task | done | — | §4 | Mobile nav + auth-flow fixes (2026-07-10, off-plan — DEBUG_LOG ×2, FEATURE_MOD_LOG). | [detail](./records/R-0164.md) |
-| R-0165 | task | open | — | §4 | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
-| R-0166 | task | open | — | §4 | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
-| R-0167 | task | done | — | §5 | ✅ Spreadsheet-grid cat editor (shipped 2026-06-29) | [detail](./records/R-0167.md) |
-| R-0168 | task | done | — | §5 | Visual/UX consistency — Core done 2026-06-30; folds into the new cross-cutting | [detail](./records/R-0168.md) |
-| R-0169 | task | done | superseded | §5 | ✅ AdminAuth hardening (UX side) — DONE (2026-06-29 → 2026-06-30). | [detail](./records/R-0169.md) |
-| R-0170 | task | done | — | §5 | Emergency-bypass buttons removed (commit 0cd9c2c) | [detail](./records/R-0170.md) |
-| R-0171 | task | done | — | §5 | 10s init-timeout removed (commit dc1d748) — a vestigial guard for the long-fixed indexedDB persistence hang | [detail](./records/R-0171.md) |
-| R-0172 | task | done | — | §5 | Dead/duplicate cleanup (routes + example) — ✅ removed in Phase 3A | [detail](./records/R-0172.md) |
-| R-0173 | task | done | — | §5 | ✅ react-admin decision — REMOVED (2026-06-29); the whole subsystem was dead | [detail](./records/R-0173.md) |
-| R-0174 | task | open | — | §5 | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
-| R-0175 | task | done | — | §5 | ✅ Two auth listeners — CONSOLIDATED (commit dc1d748) | [detail](./records/R-0175.md) |
-| R-0176 | task | open | — | §6 | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
-| R-0177 | task | open | — | §6 | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
-| R-0178 | task | open | — | §6 | Tables → cards — list views reflow to stacked cards or scrollable tables on narrow screens | [detail](./records/R-0178.md) |
-| R-0179 | task | open | — | §6 | Batch-tagging UIs (tag-images / tag-videos) — the grid + multi-select + CatSelectorModal flow on touch; or explicitly… | [detail](./records/R-0179.md) |
-| R-0180 | task | open | — | §6 | Forms on mobile — cat add/edit, announcement create, about-content editor: input sizing and modal fit | [detail](./records/R-0180.md) |
-| R-0181 | task | open | — | §6 | Inline-style layout makes responsive work harder — coordinate with §5's convention decision first | [detail](./records/R-0181.md) |
-| R-0182 | task | done | — | §7 | ✅ EXECUTED (2026-07-19) — complexity retirement (duplication + local-state sprawl). | [detail](./records/R-0182.md) |
-| R-0183 | task | done | — | §7 | ✅ YouTube credential source unified — the admin re-authorize button now fixes everything (FIXED 2026-07-26) | [detail](./records/R-0183.md) |
-| R-0184 | task | done | — | §7 | ✅ manage-playlists POST read a global env var for the channel ID (found + FIXED 2026-07-26) | [detail](./records/R-0184.md) |
-| R-0185 | task | done | — | §7 | ✅ Admin OAuth flow requested too few scopes (found + FIXED 2026-07-26, 05fdbd9). | [detail](./records/R-0185.md) |
-| R-0186 | task | done | — | §7 | ✅ Three /admin/tag-videos write-path bugs (found + FIXED 2026-07-26 — b5f08b7, 80ba04a, dc8391f) | [detail](./records/R-0186.md) |
-| R-0187 | task | done | — | §7 | 🔑 Principle adopted (owner, 2026-07-26): YouTube is the source of truth for video data | [detail](./records/R-0187.md) |
-| R-0188 | task | done | — | §7 | ✅ Batch edits reached YouTube but never Firestore (owner-reported + FIXED 2026-07-26) | [detail](./records/R-0188.md) |
-| R-0189 | task | open | — | §7 | 📄 NEW workstream — per-page admin button spec sheets; the first, tag-videos, has shipped | [detail](./records/R-0189.md) |
-| R-0190 | task | done | — | §7 | ✅ SECURITY (FIXED 2026-06-28): the permission-matrix API route is gated. | [detail](./records/R-0190.md) |
-| R-0191 | task | done | — | §7 | ✅ SECURITY (FIXED 2026-06-28): gated the remaining /api/admin/* routes. | [detail](./records/R-0191.md) |
-| R-0192 | task | done | — | §7 | ✅ Admin CMS writes un-blocked (DONE 2026-06-29; deployed + browser-verified). | [detail](./records/R-0192.md) |
-| R-0193 | task | done | — | §7 | ✅ users / role-assignment — FIXED and browser-verified on the members page | [detail](./records/R-0193.md) |
-| R-0194 | task | done | — | §7 | ✅ Deployment-target cleanup (DONE) — Vercel is the deployment target. | [detail](./records/R-0194.md) |
-| R-0195 | task | open | — | §7 | Error handling — read paths swallow errors into []/null (silent degradation); align with the fail-loud convention | [detail](./records/R-0195.md) |
-| R-0196 | task | open | — | §7 | Structured logging — replace ad-hoc `console.*` with per-module loggers, and never log secrets | [detail](./records/R-0196.md) |
-| R-0197 | task | done | — | §7 | ✅ 🔴 PII in the auth logs — FIXED 2026-08-01 | [detail](./records/R-0197.md) |
-| R-0198 | task | done | — | §7 | ✅ API route auth — DONE; closed in two passes and re-verified 2026-08-01 | [detail](./records/R-0198.md) |
-| R-0199 | task | done | — | §7 | ✅ RBAC collection drift — DONE (2026-06-28, 5c096a9) | [detail](./records/R-0199.md) |
-| R-0200 | task | done | — | §7 | Dead code — ✅ route variants + MIGRATION_EXAMPLE.ts removed (Phase 3A). | [detail](./records/R-0200.md) |
-| R-0201 | task | done | — | §7 | Build pipeline — ✅ build no longer exports to GCS; Phase 2 aligned it to fetch-static-assets + next build | [detail](./records/R-0201.md) |
-| R-0202 | task | open | — | §7 | Request validation — no zod/schema at API boundaries. | [detail](./records/R-0202.md) |
-| R-0203 | task | open | — | §7 | Upload-on-edit for posts (shared media-upload util) | [detail](./records/R-0203.md) |
-| R-0204 | task | done | — | §7a | Cats moved to build/server reads via the Admin SDK, baked into the home + adoption Server Components with ISR | [detail](./records/R-0204.md) |
-| R-0205 | task | done | — | §7a | The marker { pointId → cats } map is baked in page.tsx — zero client Firestore queries for avatars | [detail](./records/R-0205.md) |
-| R-0206 | task | done | — | §7a | On-demand path: POST /api/revalidate wired to every admin cat-write, so edits reflect without a redeploy | [detail](./records/R-0206.md) |
-| R-0207 | task | done | — | §7a | Resolved the page.tsx client-Web-SDK-on-server tech-debt (now Admin SDK). | [detail](./records/R-0207.md) |
-| R-0208 | task | open | — | §7a | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
-| R-0209 | task | done | — | §7a | ✅ Carried follow-up — DONE 2026-06-30; the dead static-data export seam was removed | [detail](./records/R-0209.md) |
-| R-0210 | task | done | — | §8 | Privacy policy + terms content (Korean; PIPA) — done 2026-07-10 | [detail](./records/R-0210.md) |
-| R-0211 | task | done | — | §8 | Data-subject rights: account withdrawal/deletion (탈퇴) — done 2026-07-10 | [detail](./records/R-0211.md) |
-| R-0212 | task | done | — | §8 | Wire the footer legal links to real pages/routes — done 2026-07-10 | [detail](./records/R-0212.md) |
-| R-0213 | task | done | — | §8 | Consent touchpoints at signup (email path) — done 2026-07-10 | [detail](./records/R-0213.md) |
-| R-0214 | task | done | — | §8 | ✅ Consent capture for the phone / Kakao paths — RESOLVED 2026-08-01, but not the way this item assumed | [detail](./records/R-0214.md) |
-| R-0215 | task | open | — | §8 | Verify Kakao scopes + document received fields (compliance-plan task 8). | [detail](./records/R-0215.md) |
-| R-0216 | task | open | — | §8 | Professional/legal review of the policy text + consent flows before scaling. | [detail](./records/R-0216.md) |
-| R-0217 | task | open | — | §8 | Security audit vs the PIPA safety-measures standard (compliance-plan task 7). | [detail](./records/R-0217.md) |
-| R-0218 | task | done | — | §8 | Stub docs/compliance/ exists (compliance-plan.md). | [detail](./records/R-0218.md) |
-| R-0219 | task | done | — | §9 | ?mountain= switch is a no-op — MountainSelector sets the query but getCurrentMountainId() only reads env | [detail](./records/R-0219.md) |
-| R-0220 | task | done | — | §9 | Hard-coded service-account path + bucket fallbacks — partially done 2026-07-10 | [detail](./records/R-0220.md) |
-| R-0221 | task | done | — | §9 | Hard-coded map image path in the map host; source it from mountain config. | [detail](./records/R-0221.md) |
-| R-0222 | task | done | — | §9 | ✅ mountains.json vs permissions.json inconsistency — CLOSED by M5.4a (2026-07-23) | [detail](./records/R-0222.md) |
-| R-0223 | task | done | — | §9 | ✅ Theme wired through — CLOSED by M8 (a237e8b, 2026-07-25) | [detail](./records/R-0223.md) |
-| R-0224 | task | open | — | §9 | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
-| R-0225 | task | done | — | §10 | Test stack bootstrapped (Vitest) — npm test / npm run test:smoke, first suite tests/smoke/smoke.test.ts | [detail](./records/R-0225.md) |
-| R-0226 | task | done | — | §10 | Playwright e2e harness + CI foundation landed (2026-07-11) — a hermetic Firebase Emulator Suite | [detail](./records/R-0226.md) |
-| R-0227 | task | done | — | §10 | All e2e spec suites written and green (2026-07-13 → 2026-07-15) — main-plan Phases 2–6 | [detail](./records/R-0227.md) |
-| R-0228 | task | done | — | §10 | Phase 7 done + merged to main (2026-07-16) — flake audit green | [detail](./records/R-0228.md) |
-| R-0229 | task | done | — | §10 | Test stack decided and built — Vitest for unit, emulator-backed Playwright for e2e | [detail](./records/R-0229.md) |
-| R-0230 | task | done | — | §10 | Runtime HTTP smoke — subsumed by the e2e suite, which asserts far more than 200s | [detail](./records/R-0230.md) |
-| R-0231 | task | done | — | §10 | Mock service implementations — not needed, and deliberately not built | [detail](./records/R-0231.md) |
-| R-0232 | task | done | — | §10 | Smoke/UI tests for critical public paths — delivered by the public/ + auth/ suites | [detail](./records/R-0232.md) |
-| R-0233 | task | done | — | §10 | CI wiring beyond tsc/lint — .github/workflows/ci.yml landed 2026-07-11 | [detail](./records/R-0233.md) |
-| R-0234 | task | deferred | — | §10 | Vercel Preview-URL read-only smoke (post-push; needs secrets). | [detail](./records/R-0234.md) |
-| R-0235 | task | deferred | — | §10 | WebKit project (iOS Safari) alongside the Chromium/mobile projects. | [detail](./records/R-0235.md) |
-| R-0236 | task | deferred | — | §10 | Visual-regression screenshots (masked). | [detail](./records/R-0236.md) |
-| R-0237 | task | deferred | — | §10 | Lighthouse CI / mobile perf budgets — belongs to the separate perf workstream | [detail](./records/R-0237.md) |
-| R-0238 | task | deferred | — | §10 | YouTube tagging admin flows (external API). | [detail](./records/R-0238.md) |
-| R-0239 | task | done | — | §10a | B1 0f9190f — 집사게시판 drops media upload; it is a 급식소 check-in log | [detail](./records/R-0239.md) |
-| R-0240 | task | done | — | §10a | B2 c2fc78f — config-driven, per-mountain playlist filing via `social.youtubePlaylistId` | [detail](./records/R-0240.md) |
-| R-0241 | task | done | — | §10a | B3 bd7ce23 — 집사톡 one file per section, each with its own 제목/설명 | [detail](./records/R-0241.md) |
-| R-0242 | task | done | — | §10a | B4 97b72ed + docs — 촬영일 is a calendar date; it was a day early in KST | [detail](./records/R-0242.md) |
-| R-0243 | task | done | — | §10c | C1 — ?cat=<id> on /pages/cats (DONE) | [detail](./records/R-0243.md) |
-| R-0244 | task | done | — | §10c | C2 — keyed on the cat id, not the name (DONE) | [detail](./records/R-0244.md) |
-| R-0245 | task | done | — | §10c | C3 — the 이 냥이 링크 chip (DONE 2026-08-01, owner-requested) | [detail](./records/R-0245.md) |
-| R-0246 | task | open | — | §10d | A CMS-controlled toggle for whether multiple upload is allowed | [detail](./records/R-0246.md) |
-| R-0247 | task | done | — | §10d | D1 — per-file media in 공지사항 / 입양홍보 (DONE 2026-07-30) | [detail](./records/R-0247.md) |
-| R-0248 | task | done | — | §10d | D1c — cat selector on both forms (DONE 2026-07-30, owner-requested) | [detail](./records/R-0248.md) |
-| R-0249 | task | done | — | §10d | D1d — pasted-URL lists removed (DONE 2026-07-30, owner's call) | [detail](./records/R-0249.md) |
-| R-0250 | task | done | — | §10d | D1e — filename collisions prevented (DONE 2026-07-30) | [detail](./records/R-0250.md) |
-| R-0251 | task | done | — | §10d | D1b — conspicuous separators (DONE 2026-07-30, owner-requested) | [detail](./records/R-0251.md) |
-| R-0252 | task | done | — | §10d | D2 — the multiple-upload toggle (DONE 2026-08-02), shipped as static config rather than a CMS setting | [detail](./records/R-0252.md) |
-| R-0253 | task | open | — | §10d | D3 — align the media-section order across composers (proposed, still not decided) | [detail](./records/R-0253.md) |
-| R-0254 | task | done | — | §10e | E1 — 입양홍보 expanded post shows the whole post | [detail](./records/R-0254.md) |
-| R-0255 | task | done | — | §10e | E2 — 입양홍보 posts can pop up on a site visit | [detail](./records/R-0255.md) |
-| R-0256 | task | done | — | §10e | E3 — each medium shows its 제목 / 설명 / 태그 | [detail](./records/R-0256.md) |
-| R-0257 | task | done | — | §10e | E4 — the announcement detail page joined the shared renderer | [detail](./records/R-0257.md) |
-| R-0258 | task | done | — | §10f | F1 — photos render at the video's width (be8eb77) | [detail](./records/R-0258.md) |
-| R-0259 | task | done | — | §10f | F2 — the 중요한 안내사항 banner is gone (6e55463) | [detail](./records/R-0259.md) |
-| R-0260 | task | done | — | §10f | F3 — the 30-second stall, and pages that lied during it (be36c9e) | [detail](./records/R-0260.md) |
-| R-0261 | task | done | — | §10g | G1 — POST /api/admin/video-availability (gated manage-video) asks YouTube with the | [detail](./records/R-0261.md) |
-| R-0262 | task | done | — | §10g | G2 — public reads drop missing/private videos, filtered in memory rather than by a where clause | [detail](./records/R-0262.md) |
-| R-0263 | task | done | — | §10g | G3 — the CMS keeps seeing them; /admin/tag-videos grows a panel listing the missing ones with 기록 삭제 | [detail](./records/R-0263.md) |
-| R-0264 | task | done | — | §10g | G4 — 동기화 runs the availability check as a third step, and a failure there never fails the sync | [detail](./records/R-0264.md) |
-| R-0265 | task | done | — | §10h | Videos + photos store null when the date is unknown — the same value the sync writes | [detail](./records/R-0265.md) |
-| R-0266 | task | done | — | §10h | 공지사항 / 입양홍보 gained a 촬영 날짜 field, auto-filled from the filename exactly as 집사톡 does | [detail](./records/R-0266.md) |
-| R-0267 | task | done | — | §10h | Deliberately unchanged: uploadDate / publishedAt stay new Date(), because 게시일 genuinely is now | [detail](./records/R-0267.md) |
-| R-0268 | task | done | — | §10i | MediaTile gained a title prop for the below shelf, clamped to 2 lines above the tag chips | [detail](./records/R-0268.md) |
-| R-0269 | task | done | — | §10i | The '제목 없음' filler is gone from both places it lived — it announced a missing title over a description | [detail](./records/R-0269.md) |
-| R-0270 | task | done | — | §10i | The modal albums converged onto MediaTile — the root cause of both symptoms | [detail](./records/R-0270.md) |
-| R-0271 | task | done | — | §10k | K1 — a post is addressed by (type, id), not id (c4789c5) | [detail](./records/R-0271.md) |
-| R-0272 | task | done | — | §10k | K2 — it renders in the shared post shell (d7c601f) | [detail](./records/R-0272.md) |
-| R-0273 | task | done | — | §10l | L1 — useSimpleContentForm gained an edit block (load · prefill · updatePost) | [detail](./records/R-0273.md) |
-| R-0274 | task | done | — | §10l | L2 — useRichContentForm gained the same, and NewButlerTalkForm takes a postId. | [detail](./records/R-0274.md) |
-| R-0275 | task | done | — | §10l | L3 — MediaItemList gained existing / onExistingChange, so media already on the post shows as 기존 rows | [detail](./records/R-0275.md) |
-| R-0276 | task | done | — | §10m | M1 — the about photo serves live from Storage via useAboutPhoto | [detail](./records/R-0276.md) |
-| R-0277 | task | done | — | §10m | M2 — no JSON fallback anywhere; the page and AboutContentEditor read Firestore only | [detail](./records/R-0277.md) |
-| R-0278 | task | done | — | §10m | M3 — about deleted from mountains.json (both mountains) along with its types and getter | [detail](./records/R-0278.md) |
-| R-0279 | task | done | — | §10m | M4 — the build-time about-photo leg retired from fetch-static-assets.js | [detail](./records/R-0279.md) |
-| R-0280 | task | done | — | §10m | M5 — scripts/migration/migrate-about-content-to-cms.js, APPLIED to prod 2026-08-02 | [detail](./records/R-0280.md) |
-| R-0281 | task | done | — | §10m | M6 — next.config.js allows the Storage emulator's host under the emulator flag. | [detail](./records/R-0281.md) |
-| R-0282 | task | done | — | §10n | N1 — two permissions, write-own-post-butler / write-own-post-feeding, each covering create and edit-own | [detail](./records/R-0282.md) |
-| R-0283 | task | done | — | §10n | N2 — authorUid stamped at creation is what the rules authorize against; username is display | [detail](./records/R-0283.md) |
-| R-0284 | task | done | — | §10n | N3 — rules split into create / update / delete, each with its own authorship constraint | [detail](./records/R-0284.md) |
-| R-0285 | task | done | — | §10n | N4 — board pages gate on the view-post-* permissions, and the /new routes gained a gate at all | [detail](./records/R-0285.md) |
-| R-0286 | task | done | — | §10n | N5 — member edit route /pages/posts/[postType]/[id]/edit, author-only, using the composers | [detail](./records/R-0286.md) |
-| R-0287 | task | done | — | §10n | N6 — e2e: six new member specs. Full suite 220 / 13 / 0. | [detail](./records/R-0287.md) |
-| R-0288 | task | done | — | §10n | N7 — the rules, tested directly (2026-08-03). tests/rules/posts.rules.test.ts, | [detail](./records/R-0288.md) |
-| R-0289 | task | done | — | §10p | P1 — narrow permissions, not broad ones (owner's call): upload-own-photo / upload-own-video | [detail](./records/R-0289.md) |
-| R-0290 | task | done | — | §10p | P2 — uploadedByUid is the authorization identity, mirroring §10n's authorUid | [detail](./records/R-0290.md) |
-| R-0291 | task | done | — | §10p | P3 — rules: cat_images gains a create clause gated on upload-own-photo and uploadingAsSelf() | [detail](./records/R-0291.md) |
-| R-0292 | task | done | — | §10p | P4 — API gates accept any-of. requireApiPermission takes string \| string[]. | [detail](./records/R-0292.md) |
-| R-0293 | task | done | — | §10p | P5 — tests, and mutation-tested | [detail](./records/R-0293.md) |
-| R-0294 | task | done | — | §10p | P6 — the admin UI could not manage the new permissions (owner-raised: update the 권한 tab) | [detail](./records/R-0294.md) |
-| R-0295 | task | done | — | §10p | P7 — a guard, because a comment is not a constraint: smoke compares the catalogue against permissions.json | [detail](./records/R-0295.md) |
-| R-0296 | task | done | — | §10p | P8 — deployed 2026-08-03 (owner), in the correct order, and verified against production | [detail](./records/R-0296.md) |
-| R-0297 | task | done | — | §10q | Q1 — delete opens to the author on posts_butler / posts_feeding, still refusing everyone else | [detail](./records/R-0297.md) |
-| R-0298 | task | done | — | §10q | Q2 — the reply cascade needed its own clause, because the replies belong to other people | [detail](./records/R-0298.md) |
-| R-0299 | task | done | — | §10q | Q3 — replyCount may now move ±1, not just +1 | [detail](./records/R-0299.md) |
-| R-0300 | task | done | — | §10q | Q4 — UI: 삭제 beside the existing 수정 in PostList, and inline 수정 + 삭제 on a reply's own card | [detail](./records/R-0300.md) |
-| R-0301 | task | done | — | §10q | Q5 — tests: rules suite +17 (86 total), mutation-tested, plus unit and e2e cover | [detail](./records/R-0301.md) |
-| R-0302 | task | done | — | §10q | Q6 — rules deployed 2026-08-04 (owner), verified against production | [detail](./records/R-0302.md) |
-| R-0303 | task | done | — | §10o | O1 — scripts/migration/stamp-missing-mountain-id.js audits every content collection and repairs via the Admin SDK | [detail](./records/R-0303.md) |
-| R-0304 | task | done | — | §10o | O2 — post-service.updateReplyCount recounts instead of increment(1). | [detail](./records/R-0304.md) |
-| R-0305 | task | done | — | §10r | R1 — 확인 before any write, listing every ticked 급식소 by name plus the 방문 시간 | [detail](./records/R-0305.md) |
-| R-0306 | task | done | — | §10r | R2 — the empty branch says something different: 선택한 급식소가 없어요 rather than a write warning | [detail](./records/R-0306.md) |
-| R-0307 | task | done | — | §10r | R3 — the message builder is a pure module (src/utils/feedingCheckIn.ts), not a closure in the form | [detail](./records/R-0307.md) |
-| R-0308 | task | done | — | §10r | R4 — time formatting reads the datetime-local components literally, avoiding a zone round-trip | [detail](./records/R-0308.md) |
-| R-0309 | task | done | — | §10s | S1 — scripts/migration/rename-cat.js, dry-run by default (APPLY=true to write) | [detail](./records/R-0309.md) |
-| R-0310 | task | done | — | §10s | S2 — token rewriting matches [catmodal:NAME] only, never the bare name | [detail](./records/R-0310.md) |
-| R-0311 | task | done | — | §10s | S3 — parents/offspring added after the owner's dry run (70e2c60), whole members only | [detail](./records/R-0311.md) |
-| R-0312 | task | done | — | §10s | S4 — patches merge per document before committing, since a cat can appear in two passes | [detail](./records/R-0312.md) |
-| R-0313 | task | done | — | §10s | S5 — emulator coverage + a demo-* guard — see §10s-bis below. | [detail](./records/R-0313.md) |
-| R-0314 | task | done | — | §10t | T1 — useSimpleContentForm passes videoItems through unchanged | [detail](./records/R-0314.md) |
-| R-0315 | task | done | — | §10t | T2 — youtubeDefaults.description removed from both composers and from the config type | [detail](./records/R-0315.md) |
-| R-0316 | task | done | — | §10t | T3 — the UI changed with the behaviour; the descriptionHelp override is deleted rather than reworded | [detail](./records/R-0316.md) |
-| R-0317 | task | done | — | §10u | U1 — the palette is global (supersedes M8); theme deleted from mountains.json | [detail](./records/R-0317.md) |
-| R-0318 | task | done | — | §10u | U2 — ~30 brand utilities adopt brand/accent across 9 files, admin included (D5). | [detail](./records/R-0318.md) |
-| R-0319 | task | done | — | §10u | U3 — 급식현황's freshness ramp goes green→red ⇒ blue→red, the only user-visible change in the workstream | [detail](./records/R-0319.md) |
-| R-0320 | task | done | — | §10u | U4 — feeding_spots is seeded, so the table has e2e cover for the first time. | [detail](./records/R-0320.md) |
-| R-0321 | task | done | — | §10u | U5 — design.md's scope line corrected; it had outlived the react-admin subsystem it described | [detail](./records/R-0321.md) |
-| R-0322 | task | done | — | §10u | U6 (plan Phase 4) — hygiene. All three sites resolved. | [detail](./records/R-0322.md) |
-| R-0323 | task | done | — | §10u | U7 (plan Phase 5) — the design.md audit D5 opened, deliberately UNSIZED | [detail](./records/R-0323.md) |
-| R-0324 | task | open | — | §10u | U8 — one browser confirmation of the /admin/* screens, which were never seen rendered | [detail](./records/R-0324.md) |
-| R-0325 | task | done | — | §11 | 입양홍보 (/pages/adoption) — built 2026-06-26 as an 입양 가능 냥이 갤러리 (adoptable-cats gallery) | [detail](./records/R-0325.md) |
-| R-0326 | task | done | — | §11 | 동참 (/pages/contact) — end-to-end, DONE 2026-06-28 (Variant A) | [detail](./records/R-0326.md) |
-| R-0327 | task | done | — | §7a | 산냥이집냥이 — §7a Bake the Data Layer · Task List | [detail](../docs/planning/completed/7a-bake-data-layer-tasks.md) |
+| R-0145 | task | done | — | mobile-ux | Mobile audit pass of the public pages at ≈360 / 390 / 414 px — home/map, about, 공지, FAQ, 동참, 입양홍보, albums, login | [detail](./records/R-0145.md) |
+| R-0146 | task | done | — | mobile-ux | Navigation on mobile — frosted grouped nav + hamburger dropdown audited | [detail](./records/R-0146.md) |
+| R-0147 | task | done | — | mobile-ux | Modals on mobile — shared ui/Modal verified (Lightbox + 고양이 선택 cat-picker) | [detail](./records/R-0147.md) |
+| R-0148 | task | done | — | mobile-ux | Album grids on mobile — grid-cols-2 density and tile captions/chips legible; filter-bar reduction mobile-verified | [detail](./records/R-0148.md) |
+| R-0149 | task | done | — | mobile-ux | Forms on mobile — login + contact verified: 16px inputs (no iOS auto-zoom), correct input types, single-column | [detail](./records/R-0149.md) |
+| R-0150 | task | done | — | mobile-ux | Content pages on mobile — about / 공지 / FAQ / 입양홍보 / 동참: zero horizontal overflow at 390, no fixes needed | [detail](./records/R-0150.md) |
+| R-0151 | task | done | — | mobile-ux | Map zoom / orientation / scroll — Pass 2 (2026-07-04), three owner-reported S22 bugs fixed | [detail](./records/R-0151.md) |
+| R-0152 | task | done | — | mobile-ux | Map pinch-bounce pin loss — S22 (2026-07-05, DEBUG_LOG). ✅ S22-verified by owner. | [detail](./records/R-0152.md) |
+| R-0153 | task | done | — | mobile-ux | Portrait-only mobile map + one-line landscape nav (2026-07-05, FEATURE_MOD_LOG). | [detail](./records/R-0153.md) |
+| R-0154 | task | done | — | mobile-ux | Static clustering — durable fix for the recurring pin loss (2026-07-05, DEBUG_LOG). | [detail](./records/R-0154.md) |
+| R-0155 | task | done | — | mobile-ux | Cleanup: npm uninstall leaflet.markercluster (2026-07-05) — dead dependency removed | [detail](./records/R-0155.md) |
+| R-0156 | task | done | — | mobile-ux | Per-Point title-label side override (labelSide) — 2026-07-05, FEATURE_MOD_LOG. | [detail](./records/R-0156.md) |
+| R-0157 | task | done | — | mobile-ux | 급식소 관리 (feeding-station points) admin CMS — 2026-07-05, `FEATURE_MOD_LOG` | [detail](./records/R-0157.md) |
+| R-0158 | task | done | — | mobile-ux | Mobile lightbox pinch-to-zoom (2026-07-08, off-plan) — react-zoom-pan-pinch wraps the image on mobile only | [detail](./records/R-0158.md) |
+| R-0159 | task | done | — | mobile-ux | Back button / swipe-back closes modals (2026-07-08, off-plan) — useModalLayer pushes a history entry on open | [detail](./records/R-0159.md) |
+| R-0160 | task | done | — | mobile-ux | Page-wide UI scale reduction (2026-07-08–09, off-plan) | [detail](./records/R-0160.md) |
+| R-0161 | task | done | — | mobile-ux | Map mobile quirks — DEVICE-OWED (remaining): cluster radius tuning, edge-clipping, spiderfy ergonomics | [detail](./records/R-0161.md) |
+| R-0162 | task | done | — | mobile-ux | Map re-fit on resize — mobile; MapViewController re-fits and re-clamps min-zoom on resize | [detail](./records/R-0162.md) |
+| R-0163 | task | done | — | mobile-ux | Touch-target sizing, hit areas, and hover-only affordances that do not exist on touch | [detail](./records/R-0163.md) |
+| R-0164 | task | done | — | mobile-ux | Mobile nav + auth-flow fixes (2026-07-10, off-plan — DEBUG_LOG ×2, FEATURE_MOD_LOG). | [detail](./records/R-0164.md) |
+| R-0165 | task | open | — | mobile-ux | Performance on mobile networks — image sizes, above-the-fold, the thumbnail preloader's eagerness on cellular | [detail](./records/R-0165.md) |
+| R-0166 | task | open | — | mobile-ux | Sign-in-gated surfaces at mobile widths: butler*talk, butler_stream, mypage. *(mypage + | [detail](./records/R-0166.md) |
+| R-0167 | task | done | — | admin-cleanup | ✅ Spreadsheet-grid cat editor (shipped 2026-06-29) | [detail](./records/R-0167.md) |
+| R-0168 | task | done | — | admin-cleanup | Visual/UX consistency — Core done 2026-06-30; folds into the new cross-cutting | [detail](./records/R-0168.md) |
+| R-0169 | task | done | superseded | admin-cleanup | ✅ AdminAuth hardening (UX side) — DONE (2026-06-29 → 2026-06-30). | [detail](./records/R-0169.md) |
+| R-0170 | task | done | — | admin-cleanup | Emergency-bypass buttons removed (commit 0cd9c2c) | [detail](./records/R-0170.md) |
+| R-0171 | task | done | — | admin-cleanup | 10s init-timeout removed (commit dc1d748) — a vestigial guard for the long-fixed indexedDB persistence hang | [detail](./records/R-0171.md) |
+| R-0172 | task | done | — | admin-cleanup | Dead/duplicate cleanup (routes + example) — ✅ removed in Phase 3A | [detail](./records/R-0172.md) |
+| R-0173 | task | done | — | admin-cleanup | ✅ react-admin decision — REMOVED (2026-06-29); the whole subsystem was dead | [detail](./records/R-0173.md) |
+| R-0174 | task | open | — | admin-cleanup | Unified branded design + admin Korean — IN PROGRESS (2026-06-30, handoffs 17–18). | [detail](./records/R-0174.md) |
+| R-0175 | task | done | — | admin-cleanup | ✅ Two auth listeners — CONSOLIDATED (commit dc1d748) | [detail](./records/R-0175.md) |
+| R-0176 | task | open | — | admin-mobile | Decide the mobile-supported admin task set vs the desktop-only heavy tasks | [detail](./records/R-0176.md) |
+| R-0177 | task | open | — | admin-mobile | Admin nav on mobile — the top nav needs a responsive pattern (drawer/hamburger) | [detail](./records/R-0177.md) |
+| R-0178 | task | open | — | admin-mobile | Tables → cards — list views reflow to stacked cards or scrollable tables on narrow screens | [detail](./records/R-0178.md) |
+| R-0179 | task | open | — | admin-mobile | Batch-tagging UIs (tag-images / tag-videos) — the grid + multi-select + CatSelectorModal flow on touch; or explicitly… | [detail](./records/R-0179.md) |
+| R-0180 | task | open | — | admin-mobile | Forms on mobile — cat add/edit, announcement create, about-content editor: input sizing and modal fit | [detail](./records/R-0180.md) |
+| R-0181 | task | open | — | admin-mobile | Inline-style layout makes responsive work harder — coordinate with §5's convention decision first | [detail](./records/R-0181.md) |
+| R-0182 | task | done | — | tech-debt | ✅ EXECUTED (2026-07-19) — complexity retirement (duplication + local-state sprawl). | [detail](./records/R-0182.md) |
+| R-0183 | task | done | — | tech-debt | ✅ YouTube credential source unified — the admin re-authorize button now fixes everything (FIXED 2026-07-26) | [detail](./records/R-0183.md) |
+| R-0184 | task | done | — | tech-debt | ✅ manage-playlists POST read a global env var for the channel ID (found + FIXED 2026-07-26) | [detail](./records/R-0184.md) |
+| R-0185 | task | done | — | tech-debt | ✅ Admin OAuth flow requested too few scopes (found + FIXED 2026-07-26, 05fdbd9). | [detail](./records/R-0185.md) |
+| R-0186 | task | done | — | tech-debt | ✅ Three /admin/tag-videos write-path bugs (found + FIXED 2026-07-26 — b5f08b7, 80ba04a, dc8391f) | [detail](./records/R-0186.md) |
+| R-0187 | task | done | — | tech-debt | 🔑 Principle adopted (owner, 2026-07-26): YouTube is the source of truth for video data | [detail](./records/R-0187.md) |
+| R-0188 | task | done | — | tech-debt | ✅ Batch edits reached YouTube but never Firestore (owner-reported + FIXED 2026-07-26) | [detail](./records/R-0188.md) |
+| R-0189 | task | open | — | tech-debt | 📄 NEW workstream — per-page admin button spec sheets; the first, tag-videos, has shipped | [detail](./records/R-0189.md) |
+| R-0190 | task | done | — | tech-debt | ✅ SECURITY (FIXED 2026-06-28): the permission-matrix API route is gated. | [detail](./records/R-0190.md) |
+| R-0191 | task | done | — | tech-debt | ✅ SECURITY (FIXED 2026-06-28): gated the remaining /api/admin/* routes. | [detail](./records/R-0191.md) |
+| R-0192 | task | done | — | tech-debt | ✅ Admin CMS writes un-blocked (DONE 2026-06-29; deployed + browser-verified). | [detail](./records/R-0192.md) |
+| R-0193 | task | done | — | tech-debt | ✅ users / role-assignment — FIXED and browser-verified on the members page | [detail](./records/R-0193.md) |
+| R-0194 | task | done | — | tech-debt | ✅ Deployment-target cleanup (DONE) — Vercel is the deployment target. | [detail](./records/R-0194.md) |
+| R-0195 | task | open | — | tech-debt | Error handling — read paths swallow errors into []/null (silent degradation); align with the fail-loud convention | [detail](./records/R-0195.md) |
+| R-0196 | task | open | — | tech-debt | Structured logging — replace ad-hoc `console.*` with per-module loggers, and never log secrets | [detail](./records/R-0196.md) |
+| R-0197 | task | done | — | tech-debt | ✅ 🔴 PII in the auth logs — FIXED 2026-08-01 | [detail](./records/R-0197.md) |
+| R-0198 | task | done | — | tech-debt | ✅ API route auth — DONE; closed in two passes and re-verified 2026-08-01 | [detail](./records/R-0198.md) |
+| R-0199 | task | done | — | tech-debt | ✅ RBAC collection drift — DONE (2026-06-28, 5c096a9) | [detail](./records/R-0199.md) |
+| R-0200 | task | done | — | tech-debt | Dead code — ✅ route variants + MIGRATION_EXAMPLE.ts removed (Phase 3A). | [detail](./records/R-0200.md) |
+| R-0201 | task | done | — | tech-debt | Build pipeline — ✅ build no longer exports to GCS; Phase 2 aligned it to fetch-static-assets + next build | [detail](./records/R-0201.md) |
+| R-0202 | task | open | — | tech-debt | Request validation — no zod/schema at API boundaries. | [detail](./records/R-0202.md) |
+| R-0203 | task | open | — | tech-debt | Upload-on-edit for posts (shared media-upload util) | [detail](./records/R-0203.md) |
+| R-0204 | task | done | — | bake-data-layer | Cats moved to build/server reads via the Admin SDK, baked into the home + adoption Server Components with ISR | [detail](./records/R-0204.md) |
+| R-0205 | task | done | — | bake-data-layer | The marker { pointId → cats } map is baked in page.tsx — zero client Firestore queries for avatars | [detail](./records/R-0205.md) |
+| R-0206 | task | done | — | bake-data-layer | On-demand path: POST /api/revalidate wired to every admin cat-write, so edits reflect without a redeploy | [detail](./records/R-0206.md) |
+| R-0207 | task | done | — | bake-data-layer | Resolved the page.tsx client-Web-SDK-on-server tech-debt (now Admin SDK). | [detail](./records/R-0207.md) |
+| R-0208 | task | open | — | bake-data-layer | Timing: qualitative win proven (zero client cat reads); no ms figure captured. | [detail](./records/R-0208.md) |
+| R-0209 | task | done | — | bake-data-layer | ✅ Carried follow-up — DONE 2026-06-30; the dead static-data export seam was removed | [detail](./records/R-0209.md) |
+| R-0210 | task | done | — | compliance | Privacy policy + terms content (Korean; PIPA) — done 2026-07-10 | [detail](./records/R-0210.md) |
+| R-0211 | task | done | — | compliance | Data-subject rights: account withdrawal/deletion (탈퇴) — done 2026-07-10 | [detail](./records/R-0211.md) |
+| R-0212 | task | done | — | compliance | Wire the footer legal links to real pages/routes — done 2026-07-10 | [detail](./records/R-0212.md) |
+| R-0213 | task | done | — | compliance | Consent touchpoints at signup (email path) — done 2026-07-10 | [detail](./records/R-0213.md) |
+| R-0214 | task | done | — | compliance | ✅ Consent capture for the phone / Kakao paths — RESOLVED 2026-08-01, but not the way this item assumed | [detail](./records/R-0214.md) |
+| R-0215 | task | open | — | compliance | Verify Kakao scopes + document received fields (compliance-plan task 8). | [detail](./records/R-0215.md) |
+| R-0216 | task | open | — | compliance | Professional/legal review of the policy text + consent flows before scaling. | [detail](./records/R-0216.md) |
+| R-0217 | task | open | — | compliance | Security audit vs the PIPA safety-measures standard (compliance-plan task 7). | [detail](./records/R-0217.md) |
+| R-0218 | task | done | — | compliance | Stub docs/compliance/ exists (compliance-plan.md). | [detail](./records/R-0218.md) |
+| R-0219 | task | done | — | multi-tenant | ?mountain= switch is a no-op — MountainSelector sets the query but getCurrentMountainId() only reads env | [detail](./records/R-0219.md) |
+| R-0220 | task | done | — | multi-tenant | Hard-coded service-account path + bucket fallbacks — partially done 2026-07-10 | [detail](./records/R-0220.md) |
+| R-0221 | task | done | — | multi-tenant | Hard-coded map image path in the map host; source it from mountain config. | [detail](./records/R-0221.md) |
+| R-0222 | task | done | — | multi-tenant | ✅ mountains.json vs permissions.json inconsistency — CLOSED by M5.4a (2026-07-23) | [detail](./records/R-0222.md) |
+| R-0223 | task | done | — | multi-tenant | ✅ Theme wired through — CLOSED by M8 (a237e8b, 2026-07-25) | [detail](./records/R-0223.md) |
+| R-0224 | task | open | — | multi-tenant | Per-mountain DB isolation at the service-factory seam. Seam parameterized | [detail](./records/R-0224.md) |
+| R-0225 | task | done | — | testing | Test stack bootstrapped (Vitest) — npm test / npm run test:smoke, first suite tests/smoke/smoke.test.ts | [detail](./records/R-0225.md) |
+| R-0226 | task | done | — | testing | Playwright e2e harness + CI foundation landed (2026-07-11) — a hermetic Firebase Emulator Suite | [detail](./records/R-0226.md) |
+| R-0227 | task | done | — | testing | All e2e spec suites written and green (2026-07-13 → 2026-07-15) — main-plan Phases 2–6 | [detail](./records/R-0227.md) |
+| R-0228 | task | done | — | testing | Phase 7 done + merged to main (2026-07-16) — flake audit green | [detail](./records/R-0228.md) |
+| R-0229 | task | done | — | testing | Test stack decided and built — Vitest for unit, emulator-backed Playwright for e2e | [detail](./records/R-0229.md) |
+| R-0230 | task | done | — | testing | Runtime HTTP smoke — subsumed by the e2e suite, which asserts far more than 200s | [detail](./records/R-0230.md) |
+| R-0231 | task | done | — | testing | Mock service implementations — not needed, and deliberately not built | [detail](./records/R-0231.md) |
+| R-0232 | task | done | — | testing | Smoke/UI tests for critical public paths — delivered by the public/ + auth/ suites | [detail](./records/R-0232.md) |
+| R-0233 | task | done | — | testing | CI wiring beyond tsc/lint — .github/workflows/ci.yml landed 2026-07-11 | [detail](./records/R-0233.md) |
+| R-0234 | task | deferred | — | testing | Vercel Preview-URL read-only smoke (post-push; needs secrets). | [detail](./records/R-0234.md) |
+| R-0235 | task | deferred | — | testing | WebKit project (iOS Safari) alongside the Chromium/mobile projects. | [detail](./records/R-0235.md) |
+| R-0236 | task | deferred | — | testing | Visual-regression screenshots (masked). | [detail](./records/R-0236.md) |
+| R-0237 | task | deferred | — | testing | Lighthouse CI / mobile perf budgets — belongs to the separate perf workstream | [detail](./records/R-0237.md) |
+| R-0238 | task | deferred | — | testing | YouTube tagging admin flows (external API). | [detail](./records/R-0238.md) |
+| R-0239 | task | done | — | post-composer | B1 0f9190f — 집사게시판 drops media upload; it is a 급식소 check-in log | [detail](./records/R-0239.md) |
+| R-0240 | task | done | — | post-composer | B2 c2fc78f — config-driven, per-mountain playlist filing via `social.youtubePlaylistId` | [detail](./records/R-0240.md) |
+| R-0241 | task | done | — | post-composer | B3 bd7ce23 — 집사톡 one file per section, each with its own 제목/설명 | [detail](./records/R-0241.md) |
+| R-0242 | task | done | — | post-composer | B4 97b72ed + docs — 촬영일 is a calendar date; it was a day early in KST | [detail](./records/R-0242.md) |
+| R-0243 | task | done | — | cat-modal-link | C1 — ?cat=<id> on /pages/cats (DONE) | [detail](./records/R-0243.md) |
+| R-0244 | task | done | — | cat-modal-link | C2 — keyed on the cat id, not the name (DONE) | [detail](./records/R-0244.md) |
+| R-0245 | task | done | — | cat-modal-link | C3 — the 이 냥이 링크 chip (DONE 2026-08-01, owner-requested) | [detail](./records/R-0245.md) |
+| R-0246 | task | open | — | per-file-media | A CMS-controlled toggle for whether multiple upload is allowed | [detail](./records/R-0246.md) |
+| R-0247 | task | done | — | per-file-media | D1 — per-file media in 공지사항 / 입양홍보 (DONE 2026-07-30) | [detail](./records/R-0247.md) |
+| R-0248 | task | done | — | per-file-media | D1c — cat selector on both forms (DONE 2026-07-30, owner-requested) | [detail](./records/R-0248.md) |
+| R-0249 | task | done | — | per-file-media | D1d — pasted-URL lists removed (DONE 2026-07-30, owner's call) | [detail](./records/R-0249.md) |
+| R-0250 | task | done | — | per-file-media | D1e — filename collisions prevented (DONE 2026-07-30) | [detail](./records/R-0250.md) |
+| R-0251 | task | done | — | per-file-media | D1b — conspicuous separators (DONE 2026-07-30, owner-requested) | [detail](./records/R-0251.md) |
+| R-0252 | task | done | — | per-file-media | D2 — the multiple-upload toggle (DONE 2026-08-02), shipped as static config rather than a CMS setting | [detail](./records/R-0252.md) |
+| R-0253 | task | open | — | per-file-media | D3 — align the media-section order across composers (proposed, still not decided) | [detail](./records/R-0253.md) |
+| R-0254 | task | done | — | post-media | E1 — 입양홍보 expanded post shows the whole post | [detail](./records/R-0254.md) |
+| R-0255 | task | done | — | post-media | E2 — 입양홍보 posts can pop up on a site visit | [detail](./records/R-0255.md) |
+| R-0256 | task | done | — | post-media | E3 — each medium shows its 제목 / 설명 / 태그 | [detail](./records/R-0256.md) |
+| R-0257 | task | done | — | post-media | E4 — the announcement detail page joined the shared renderer | [detail](./records/R-0257.md) |
+| R-0258 | task | done | — | post-surfaces | F1 — photos render at the video's width (be8eb77) | [detail](./records/R-0258.md) |
+| R-0259 | task | done | — | post-surfaces | F2 — the 중요한 안내사항 banner is gone (6e55463) | [detail](./records/R-0259.md) |
+| R-0260 | task | done | — | post-surfaces | F3 — the 30-second stall, and pages that lied during it (be36c9e) | [detail](./records/R-0260.md) |
+| R-0261 | task | done | — | youtube-deletion | G1 — POST /api/admin/video-availability (gated manage-video) asks YouTube with the | [detail](./records/R-0261.md) |
+| R-0262 | task | done | — | youtube-deletion | G2 — public reads drop missing/private videos, filtered in memory rather than by a where clause | [detail](./records/R-0262.md) |
+| R-0263 | task | done | — | youtube-deletion | G3 — the CMS keeps seeing them; /admin/tag-videos grows a panel listing the missing ones with 기록 삭제 | [detail](./records/R-0263.md) |
+| R-0264 | task | done | — | youtube-deletion | G4 — 동기화 runs the availability check as a third step, and a failure there never fails the sync | [detail](./records/R-0264.md) |
+| R-0265 | task | done | — | capture-date | Videos + photos store null when the date is unknown — the same value the sync writes | [detail](./records/R-0265.md) |
+| R-0266 | task | done | — | capture-date | 공지사항 / 입양홍보 gained a 촬영 날짜 field, auto-filled from the filename exactly as 집사톡 does | [detail](./records/R-0266.md) |
+| R-0267 | task | done | — | capture-date | Deliberately unchanged: uploadDate / publishedAt stay new Date(), because 게시일 genuinely is now | [detail](./records/R-0267.md) |
+| R-0268 | task | done | — | album-tile | MediaTile gained a title prop for the below shelf, clamped to 2 lines above the tag chips | [detail](./records/R-0268.md) |
+| R-0269 | task | done | — | album-tile | The '제목 없음' filler is gone from both places it lived — it announced a missing title over a description | [detail](./records/R-0269.md) |
+| R-0270 | task | done | — | album-tile | The modal albums converged onto MediaTile — the root cause of both symptoms | [detail](./records/R-0270.md) |
+| R-0271 | task | done | — | post-detail | K1 — a post is addressed by (type, id), not id (c4789c5) | [detail](./records/R-0271.md) |
+| R-0272 | task | done | — | post-detail | K2 — it renders in the shared post shell (d7c601f) | [detail](./records/R-0272.md) |
+| R-0273 | task | done | — | edit-composers | L1 — useSimpleContentForm gained an edit block (load · prefill · updatePost) | [detail](./records/R-0273.md) |
+| R-0274 | task | done | — | edit-composers | L2 — useRichContentForm gained the same, and NewButlerTalkForm takes a postId. | [detail](./records/R-0274.md) |
+| R-0275 | task | done | — | edit-composers | L3 — MediaItemList gained existing / onExistingChange, so media already on the post shows as 기존 rows | [detail](./records/R-0275.md) |
+| R-0276 | task | done | — | about-cms | M1 — the about photo serves live from Storage via useAboutPhoto | [detail](./records/R-0276.md) |
+| R-0277 | task | done | — | about-cms | M2 — no JSON fallback anywhere; the page and AboutContentEditor read Firestore only | [detail](./records/R-0277.md) |
+| R-0278 | task | done | — | about-cms | M3 — about deleted from mountains.json (both mountains) along with its types and getter | [detail](./records/R-0278.md) |
+| R-0279 | task | done | — | about-cms | M4 — the build-time about-photo leg retired from fetch-static-assets.js | [detail](./records/R-0279.md) |
+| R-0280 | task | done | — | about-cms | M5 — scripts/migration/migrate-about-content-to-cms.js, APPLIED to prod 2026-08-02 | [detail](./records/R-0280.md) |
+| R-0281 | task | done | — | about-cms | M6 — next.config.js allows the Storage emulator's host under the emulator flag. | [detail](./records/R-0281.md) |
+| R-0282 | task | done | — | member-posts | N1 — two permissions, write-own-post-butler / write-own-post-feeding, each covering create and edit-own | [detail](./records/R-0282.md) |
+| R-0283 | task | done | — | member-posts | N2 — authorUid stamped at creation is what the rules authorize against; username is display | [detail](./records/R-0283.md) |
+| R-0284 | task | done | — | member-posts | N3 — rules split into create / update / delete, each with its own authorship constraint | [detail](./records/R-0284.md) |
+| R-0285 | task | done | — | member-posts | N4 — board pages gate on the view-post-* permissions, and the /new routes gained a gate at all | [detail](./records/R-0285.md) |
+| R-0286 | task | done | — | member-posts | N5 — member edit route /pages/posts/[postType]/[id]/edit, author-only, using the composers | [detail](./records/R-0286.md) |
+| R-0287 | task | done | — | member-posts | N6 — e2e: six new member specs. Full suite 220 / 13 / 0. | [detail](./records/R-0287.md) |
+| R-0288 | task | done | — | member-posts | N7 — the rules, tested directly (2026-08-03). tests/rules/posts.rules.test.ts, | [detail](./records/R-0288.md) |
+| R-0289 | task | done | — | member-media | P1 — narrow permissions, not broad ones (owner's call): upload-own-photo / upload-own-video | [detail](./records/R-0289.md) |
+| R-0290 | task | done | — | member-media | P2 — uploadedByUid is the authorization identity, mirroring §10n's authorUid | [detail](./records/R-0290.md) |
+| R-0291 | task | done | — | member-media | P3 — rules: cat_images gains a create clause gated on upload-own-photo and uploadingAsSelf() | [detail](./records/R-0291.md) |
+| R-0292 | task | done | — | member-media | P4 — API gates accept any-of. requireApiPermission takes string \| string[]. | [detail](./records/R-0292.md) |
+| R-0293 | task | done | — | member-media | P5 — tests, and mutation-tested | [detail](./records/R-0293.md) |
+| R-0294 | task | done | — | member-media | P6 — the admin UI could not manage the new permissions (owner-raised: update the 권한 tab) | [detail](./records/R-0294.md) |
+| R-0295 | task | done | — | member-media | P7 — a guard, because a comment is not a constraint: smoke compares the catalogue against permissions.json | [detail](./records/R-0295.md) |
+| R-0296 | task | done | — | member-media | P8 — deployed 2026-08-03 (owner), in the correct order, and verified against production | [detail](./records/R-0296.md) |
+| R-0297 | task | done | — | post-deletion | Q1 — delete opens to the author on posts_butler / posts_feeding, still refusing everyone else | [detail](./records/R-0297.md) |
+| R-0298 | task | done | — | post-deletion | Q2 — the reply cascade needed its own clause, because the replies belong to other people | [detail](./records/R-0298.md) |
+| R-0299 | task | done | — | post-deletion | Q3 — replyCount may now move ±1, not just +1 | [detail](./records/R-0299.md) |
+| R-0300 | task | done | — | post-deletion | Q4 — UI: 삭제 beside the existing 수정 in PostList, and inline 수정 + 삭제 on a reply's own card | [detail](./records/R-0300.md) |
+| R-0301 | task | done | — | post-deletion | Q5 — tests: rules suite +17 (86 total), mutation-tested, plus unit and e2e cover | [detail](./records/R-0301.md) |
+| R-0302 | task | done | — | post-deletion | Q6 — rules deployed 2026-08-04 (owner), verified against production | [detail](./records/R-0302.md) |
+| R-0303 | task | done | — | no-mountain-id | O1 — scripts/migration/stamp-missing-mountain-id.js audits every content collection and repairs via the Admin SDK | [detail](./records/R-0303.md) |
+| R-0304 | task | done | — | no-mountain-id | O2 — post-service.updateReplyCount recounts instead of increment(1). | [detail](./records/R-0304.md) |
+| R-0305 | task | done | — | feeding-checkin | R1 — 확인 before any write, listing every ticked 급식소 by name plus the 방문 시간 | [detail](./records/R-0305.md) |
+| R-0306 | task | done | — | feeding-checkin | R2 — the empty branch says something different: 선택한 급식소가 없어요 rather than a write warning | [detail](./records/R-0306.md) |
+| R-0307 | task | done | — | feeding-checkin | R3 — the message builder is a pure module (src/utils/feedingCheckIn.ts), not a closure in the form | [detail](./records/R-0307.md) |
+| R-0308 | task | done | — | feeding-checkin | R4 — time formatting reads the datetime-local components literally, avoiding a zone round-trip | [detail](./records/R-0308.md) |
+| R-0309 | task | done | — | cat-rename | S1 — scripts/migration/rename-cat.js, dry-run by default (APPLY=true to write) | [detail](./records/R-0309.md) |
+| R-0310 | task | done | — | cat-rename | S2 — token rewriting matches [catmodal:NAME] only, never the bare name | [detail](./records/R-0310.md) |
+| R-0311 | task | done | — | cat-rename | S3 — parents/offspring added after the owner's dry run (70e2c60), whole members only | [detail](./records/R-0311.md) |
+| R-0312 | task | done | — | cat-rename | S4 — patches merge per document before committing, since a cat can appear in two passes | [detail](./records/R-0312.md) |
+| R-0313 | task | done | — | cat-rename | S5 — emulator coverage + a demo-* guard — see §10s-bis below. | [detail](./records/R-0313.md) |
+| R-0314 | task | done | — | youtube-description | T1 — useSimpleContentForm passes videoItems through unchanged | [detail](./records/R-0314.md) |
+| R-0315 | task | done | — | youtube-description | T2 — youtubeDefaults.description removed from both composers and from the config type | [detail](./records/R-0315.md) |
+| R-0316 | task | done | — | youtube-description | T3 — the UI changed with the behaviour; the descriptionHelp override is deleted rather than reworded | [detail](./records/R-0316.md) |
+| R-0317 | task | done | — | colour | U1 — the palette is global (supersedes M8); theme deleted from mountains.json | [detail](./records/R-0317.md) |
+| R-0318 | task | done | — | colour | U2 — ~30 brand utilities adopt brand/accent across 9 files, admin included (D5). | [detail](./records/R-0318.md) |
+| R-0319 | task | done | — | colour | U3 — 급식현황's freshness ramp goes green→red ⇒ blue→red, the only user-visible change in the workstream | [detail](./records/R-0319.md) |
+| R-0320 | task | done | — | colour | U4 — feeding_spots is seeded, so the table has e2e cover for the first time. | [detail](./records/R-0320.md) |
+| R-0321 | task | done | — | colour | U5 — design.md's scope line corrected; it had outlived the react-admin subsystem it described | [detail](./records/R-0321.md) |
+| R-0322 | task | done | — | colour | U6 (plan Phase 4) — hygiene. All three sites resolved. | [detail](./records/R-0322.md) |
+| R-0323 | task | done | — | colour | U7 (plan Phase 5) — the design.md audit D5 opened, deliberately UNSIZED | [detail](./records/R-0323.md) |
+| R-0324 | task | open | — | colour | U8 — one browser confirmation of the /admin/* screens, which were never seen rendered | [detail](./records/R-0324.md) |
+| R-0325 | task | done | — | nav-gaps | 입양홍보 (/pages/adoption) — built 2026-06-26 as an 입양 가능 냥이 갤러리 (adoptable-cats gallery) | [detail](./records/R-0325.md) |
+| R-0326 | task | done | — | nav-gaps | 동참 (/pages/contact) — end-to-end, DONE 2026-06-28 (Variant A) | [detail](./records/R-0326.md) |
+| R-0327 | task | done | — | bake-data-layer | 산냥이집냥이 — §7a Bake the Data Layer · Task List | [detail](../docs/planning/completed/7a-bake-data-layer-tasks.md) |
 | R-0328 | task | deferred | — | — | Plan — 입양홍보 posts + per-cat 입양정보 | [detail](../docs/planning/completed/adoption-promotion-and-cat-adoption-info-plan.md) |
 | R-0329 | task | done | — | — | 집사게시판 미디어 분리 · 집사톡 작성기 개선 · 마운틴별 재생목록 — Plan — 20260727 | [detail](../docs/planning/completed/butler-media-separation-plan-20260727.md) |
 | R-0330 | task | done | — | — | Complexity-Retirement Assessment — 20260716 | [detail](../docs/planning/completed/complexity-retirement-assessment-20260716.md) |
 | R-0331 | task | done | — | — | Dead-code Removal Assessment — 20260711 | [detail](../docs/planning/completed/dead-code-removal-assessment-20260711.md) |
-| R-0332 | task | done | — | §7 | Deployment Cleanup Plan — Vercel-only | [detail](../docs/planning/completed/deployment-cleanup-plan.md) |
-| R-0333 | task | deferred | — | §4 | Plan — 급식소 관리 (feeding-station points) admin CMS | [detail](../docs/planning/completed/feeding-station-points-admin-cms-plan.md) |
+| R-0332 | task | done | — | tech-debt | Deployment Cleanup Plan — Vercel-only | [detail](../docs/planning/completed/deployment-cleanup-plan.md) |
+| R-0333 | task | deferred | — | mobile-ux | Plan — 급식소 관리 (feeding-station points) admin CMS | [detail](../docs/planning/completed/feeding-station-points-admin-cms-plan.md) |
 | R-0334 | task | done | — | — | Firebase read-access inventory (Client SDK vs Admin SDK) | [detail](../docs/planning/completed/firebase-read-access-inventory.md) |
 | R-0335 | task | done | — | — | Firebase SDK usage inventory (Client SDK vs Admin SDK) | [detail](../docs/planning/completed/firebase-sdk-usage-inventory.md) |
-| R-0336 | task | done | — | §10p | Member media upload on 집사톡 — narrow `upload-own-*` permissions — plan | [detail](../docs/planning/completed/member-media-upload-permissions-20260803.md) |
+| R-0336 | task | done | — | member-media | Member media upload on 집사톡 — narrow `upload-own-*` permissions — plan | [detail](../docs/planning/completed/member-media-upload-permissions-20260803.md) |
 | R-0337 | task | done | — | — | Member authoring on 집사톡 + 급식현황 — plan | [detail](../docs/planning/completed/member-post-authoring-20260802.md) |
 | R-0338 | task | done | — | — | Multi-Mountain Refactor — Execution Plan — 20260719 | [detail](../docs/planning/completed/multi-mountain-refactor-plan-20260719.md) |
 | R-0339 | decision | done | adopted | — | Multi-Tenant Architecture — Decision Framework — 20260718 | [detail](../docs/planning/completed/multi-tenant-architecture-decision-20260718.md) |
 | R-0340 | task | done | — | — | Phase 3 Cleanup — Detailed Plan | [detail](../docs/planning/completed/phase3-cleanup-plan.md) |
-| R-0341 | task | done | — | §10 | Playwright E2E Test Suite + CI — Plan (PROJECT_PLAN §10) | [detail](../docs/planning/completed/playwright-ci-plan.md) |
+| R-0341 | task | done | — | testing | Playwright E2E Test Suite + CI — Plan (PROJECT_PLAN §10) | [detail](../docs/planning/completed/playwright-ci-plan.md) |
 | R-0342 | task | done | — | — | Playwright CI — Prerequisite Plan (harness enablers, spikes, and flag resolution) | [detail](../docs/planning/completed/playwright-ci-prerequisite-plan.md) |
 | R-0343 | task | done | — | — | Color token centralization — plan — 20260805 | [detail](../docs/planning/pending/color-token-centralization-plan-20260805.md) |
 | R-0344 | task | open | — | — | Prerequisites for a real mountain #2 | [detail](../docs/planning/pending/mountain-2-prerequisites.md) |
@@ -488,40 +488,40 @@ _No requirement is in force._
 | R-0366 | question | open | — | — | Owner question: keep the dev-promotion model, or move to GitHub Flow? | [detail](./records/R-0366.md) |
 | R-0367 | task | open | — | — | Glance at the admin screens while logged in — the only unverified part of the colour work | [detail](./records/R-0367.md) |
 | R-0368 | decision | abandoned | rejected | — | Renaming the Firestore database was investigated and dropped | [detail](./records/R-0368.md) |
-| R-0369 | decision | abandoned | rejected | §10k | The `?type=` fallback for post routing was written and rejected on review | [detail](./records/R-0369.md) |
-| R-0370 | decision | done | adopted | §10u | Destructive modals keep a red button, so they are not on `useDialog.confirm()` | [detail](./records/R-0370.md) |
-| R-0371 | decision | abandoned | rejected | §10d | "One video per post" was reversed before it was built — do not implement a cap | [detail](./records/R-0371.md) |
-| R-0372 | decision | done | adopted | §10d | Not a bug: 공지사항's picker refuses videos because it is the image picker | [detail](./records/R-0372.md) |
-| R-0373 | decision | abandoned | rejected | §10c | A per-cat page /pages/cats/[id] was declined on cost — so link previews still do not show the cat | [detail](./records/R-0373.md) |
+| R-0369 | decision | abandoned | rejected | post-detail | The `?type=` fallback for post routing was written and rejected on review | [detail](./records/R-0369.md) |
+| R-0370 | decision | done | adopted | colour | Destructive modals keep a red button, so they are not on `useDialog.confirm()` | [detail](./records/R-0370.md) |
+| R-0371 | decision | abandoned | rejected | per-file-media | "One video per post" was reversed before it was built — do not implement a cap | [detail](./records/R-0371.md) |
+| R-0372 | decision | done | adopted | per-file-media | Not a bug: 공지사항's picker refuses videos because it is the image picker | [detail](./records/R-0372.md) |
+| R-0373 | decision | abandoned | rejected | cat-modal-link | A per-cat page /pages/cats/[id] was declined on cost — so link previews still do not show the cat | [detail](./records/R-0373.md) |
 | R-0374 | decision | done | adopted | — | YouTube is the source of truth for videos — no UI path may write video data to Firestore | [detail](./records/R-0374.md) |
-| R-0375 | decision | done | adopted | §10s | A cat doc id need not match the cat's name — do not "fix" it | [detail](./records/R-0375.md) |
+| R-0375 | decision | done | adopted | cat-rename | A cat doc id need not match the cat's name — do not "fix" it | [detail](./records/R-0375.md) |
 | R-0376 | decision | done | adopted | — | The YouTube refresh token lives only in Firestore — an env fallback was rejected | [detail](./records/R-0376.md) |
 | R-0377 | decision | deferred | — | — | Known gap, logged not fixed: the YouTube status panel reports healthy on a token that cannot write | [detail](./records/R-0377.md) |
 | R-0378 | decision | done | adopted | — | Everything gated on "before a real mountain #2" lives in one document — do not re-list it elsewhere | [detail](./records/R-0378.md) |
 | R-0379 | decision | done | superseded | — | The cross-subdomain sign-out defect became structurally impossible, so revokeRefreshTokens is optional hardening | [detail](./records/R-0379.md) |
 | R-0380 | decision | done | adopted | — | generate-youtube-signed-url was deleted rather than gated — it had no caller in any commit | [detail](./records/R-0380.md) |
 | R-0381 | decision | done | adopted | — | The butler post pages keep gating on `isAuthenticated` only — accepted | [detail](./records/R-0381.md) |
-| R-0382 | decision | done | adopted | §10t | A video's YouTube 설명 is taken verbatim on every composer, empty included — reversing an earlier decision | [detail](./records/R-0382.md) |
-| R-0383 | decision | done | adopted | §12 | Auto-detect long polling was discarded as a no-op; the browser is forced onto long polling instead | [detail](./records/R-0383.md) |
-| R-0384 | decision | done | adopted | §10g | `youtubeStatus` is absent on any record never checked, and absent means watchable | [detail](./records/R-0384.md) |
+| R-0382 | decision | done | adopted | youtube-description | A video's YouTube 설명 is taken verbatim on every composer, empty included — reversing an earlier decision | [detail](./records/R-0382.md) |
+| R-0383 | decision | done | adopted | open-decisions | Auto-detect long polling was discarded as a no-op; the browser is forced onto long polling instead | [detail](./records/R-0383.md) |
+| R-0384 | decision | done | adopted | youtube-deletion | `youtubeStatus` is absent on any record never checked, and absent means watchable | [detail](./records/R-0384.md) |
 | R-0385 | decision | done | adopted | — | .env.test declares the SMTP keys blank, and blank is load-bearing | [detail](./records/R-0385.md) |
 | R-0386 | decision | done | adopted | — | /api/contact still returns success when the notification fails — deliberately | [detail](./records/R-0386.md) |
 | R-0387 | decision | done | adopted | — | .env.example is force-added to git — .gitignore had swallowed it entirely | [detail](./records/R-0387.md) |
 | R-0388 | decision | done | adopted | — | The e2e "flake set" advice is retired — a red run means something again | [detail](./records/R-0388.md) |
 | R-0389 | decision | done | adopted | — | Nothing the server could not have known may affect the first client render | [detail](./records/R-0389.md) |
-| R-0390 | decision | done | adopted | §10l | Four things decided inside the edit-composer change, plus 급식현황 staying on the URL editor | [detail](./records/R-0390.md) |
+| R-0390 | decision | done | adopted | edit-composers | Four things decided inside the edit-composer change, plus 급식현황 staying on the URL editor | [detail](./records/R-0390.md) |
 | R-0391 | decision | done | adopted | — | Standing rule: snapshot before any script writes to prod data | [detail](./records/R-0391.md) |
 | R-0392 | decision | abandoned | rejected | — | A GCS export bucket was considered and rejected | [detail](./records/R-0392.md) |
 | R-0393 | decision | done | adopted | — | Weekly, not daily, backups — deliberate | [detail](./records/R-0393.md) |
 | R-0394 | decision | done | adopted | — | The Firestore shared with a second app is benign — no action needed | [detail](./records/R-0394.md) |
-| R-0395 | decision | done | adopted | §9 | The multi-tenant URL model is path-based, and planning it found an authorization inversion | [detail](./records/R-0395.md) |
+| R-0395 | decision | done | adopted | multi-tenant | The multi-tenant URL model is path-based, and planning it found an authorization inversion | [detail](./records/R-0395.md) |
 | R-0396 | decision | abandoned | rejected | — | Cross-origin session propagation would multiply the sign-out defect, not fix it | [detail](./records/R-0396.md) |
 | R-0397 | decision | done | adopted | — | Correction: Kakao needs no per-subdomain redirect URI | [detail](./records/R-0397.md) |
 | R-0398 | decision | done | adopted | — | 집사게시판 lost media upload entirely — it is a 급식소 check-in log, not a second composer | [detail](./records/R-0398.md) |
 | R-0399 | decision | abandoned | rejected | — | Replacing Firebase with Supabase to escape vendor lock-in was set aside | [detail](./records/R-0399.md) |
-| R-0400 | decision | done | adopted | §9 | The multi-tenant architecture questions Q1–Q8 were answered | [detail](./records/R-0400.md) |
-| R-0401 | decision | done | adopted | §9 | The role model is a map keyed by mountainId — one account can hold roles on several mountains | [detail](./records/R-0401.md) |
-| R-0402 | decision | done | adopted | §9 | Accepted dev-only caveat: relative links escape a path-prefixed tenant back to the default | [detail](./records/R-0402.md) |
+| R-0400 | decision | done | adopted | multi-tenant | The multi-tenant architecture questions Q1–Q8 were answered | [detail](./records/R-0400.md) |
+| R-0401 | decision | done | adopted | multi-tenant | The role model is a map keyed by mountainId — one account can hold roles on several mountains | [detail](./records/R-0401.md) |
+| R-0402 | decision | done | adopted | multi-tenant | Accepted dev-only caveat: relative links escape a path-prefixed tenant back to the default | [detail](./records/R-0402.md) |
 | R-0403 | decision | done | adopted | — | The same-day auto-commit grant was revoked — every commit is owner-gated again | [detail](./records/R-0403.md) |
 | R-0404 | decision | done | adopted | — | `build.js` also writes a gitignored `registry.db`, reversing "no .db is ever written" | [detail](./records/R-0404.md) |
 | R-0405 | decision | done | adopted | — | Work tracking lives in a root `work_tracking/` folder, scripts included — not under the app's `scripts/` | [detail](./records/R-0405.md) |
@@ -549,11 +549,11 @@ _No requirement is in force._
 | R-0427 | task | deferred | — | — | Repoint the 20 companion-document `detail_ref`s when the archive move happens | [detail](./records/R-0427.md) |
 | R-0428 | task | done | — | — | Move `PROJECT_PLAN.md` and `HANDOFF.md` into `work_tracking/` | [detail](./records/R-0428.md) |
 | R-0429 | bug | done | — | — | The `HANDOFF.md` import wrote all 57 record files with an empty body, and every count still reported success | [detail](./records/R-0429.md) |
-| R-0430 | decision | done | adopted | §9 | Management only, not custody — the second mountain owner manages content; you hold the data, the bill and the PIPA duty | [detail](./records/R-0430.md) |
-| R-0431 | decision | done | adopted | §9 | Under B1 tenant isolation is a correctness property, and the shared permission check had no mountain dimension | [detail](./records/R-0431.md) |
-| R-0432 | decision | done | adopted | §9 | GA4 stays one shared property with a `mountain_id` dimension; per-mountain dual-tagging is deferred | [detail](./records/R-0432.md) |
-| R-0433 | decision | abandoned | rejected | §9 | Closing the cross-subdomain login friction was rejected — both designs mean owning a bearer credential Firebase does not validate | [detail](./records/R-0433.md) |
-| R-0434 | decision | done | adopted | §9 | Path-based tenancy is not a one-way door — the host-rewrite middleware and the `domains` config stay | [detail](./records/R-0434.md) |
+| R-0430 | decision | done | adopted | multi-tenant | Management only, not custody — the second mountain owner manages content; you hold the data, the bill and the PIPA duty | [detail](./records/R-0430.md) |
+| R-0431 | decision | done | adopted | multi-tenant | Under B1 tenant isolation is a correctness property, and the shared permission check had no mountain dimension | [detail](./records/R-0431.md) |
+| R-0432 | decision | done | adopted | multi-tenant | GA4 stays one shared property with a `mountain_id` dimension; per-mountain dual-tagging is deferred | [detail](./records/R-0432.md) |
+| R-0433 | decision | abandoned | rejected | multi-tenant | Closing the cross-subdomain login friction was rejected — both designs mean owning a bearer credential Firebase does not validate | [detail](./records/R-0433.md) |
+| R-0434 | decision | done | adopted | multi-tenant | Path-based tenancy is not a one-way door — the host-rewrite middleware and the `domains` config stay | [detail](./records/R-0434.md) |
 | R-0435 | bug | done | — | — | The Phase 2 import truncated ten records mid-sentence, and left four of the tails orphaned in `PROJECT_PLAN.md` | [detail](./records/R-0435.md) |
 | R-0436 | task | done | — | — | 139 record titles trailed off mid-phrase — the import used an item first physical line as its title | [detail](./records/R-0436.md) |
 | R-0437 | bug | done | — | — | 193 relative links across the docs do not resolve, most of them in docs/handoff/archive/ | [detail](./records/R-0437.md) |

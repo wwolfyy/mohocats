@@ -23,7 +23,7 @@
 
 ---
 
-## 1. Snapshot (as of 2026-08-03)
+## snapshot — Snapshot (as of 2026-08-03)
 
 > ⚠️ **Audited against the code on 2026-08-02, and seven entries were wrong** — six unticked
 > boxes described work finished weeks earlier (§7 API-route auth + RBAC drift, §7a's static-data
@@ -72,7 +72,7 @@
 
 ---
 
-## 2. Work done so far (brief)
+## work-done — Work done so far (brief)
 
 The full narrative is in the hand-offs; the short version:
 
@@ -102,7 +102,7 @@ those are the forward plan.
 
 ---
 
-## 3. How this tracker works
+## how-it-works — How this tracker works
 
 - Each numbered workstream below is a **placeholder** until picked up. Picking one
   up means: (1) confirm scope/specs with the user, (2) write them into that
@@ -127,7 +127,7 @@ those are the forward plan.
 
 ---
 
-## 4. 🚧 Mobile UX optimization (public-facing)
+## mobile-ux — 🚧 Mobile UX optimization (public-facing)
 
 > **Goal:** make the entire **public** experience first-class on phones, not just
 > the landing map. The map already has a mobile path (clustering + portrait
@@ -152,7 +152,7 @@ _(Out of scope here: admin mobile — that's §6.)_
 
 ---
 
-## 5. 🚧 Admin interface cleanup (desktop)
+## admin-cleanup — 🚧 Admin interface cleanup (desktop)
 
 > **Goal (placeholder):** bring the `/admin` CMS up to a consistent, maintainable
 > desktop standard. Admin was **explicitly out of scope** for the design
@@ -170,7 +170,7 @@ _(Security/route-auth hardening overlaps §7 — coordinate so it's done once.)_
 
 ---
 
-## 6. 🚧 Admin page optimization (mobile)
+## admin-mobile — 🚧 Admin page optimization (mobile)
 
 > **Goal (placeholder):** make the admin CMS usable on phones. Admin is
 > desktop-only today (inline-styled layout, wide tables, batch-tagging grids).
@@ -187,7 +187,7 @@ _(Security/route-auth hardening overlaps §7 — coordinate so it's done once.)_
 
 ---
 
-## 7. 🚧 Codebase health / tech-debt
+## tech-debt — 🚧 Codebase health / tech-debt
 
 > **Goal (placeholder):** pay down the recurring issues the codebase deep-dives
 > flagged. Tracked here so they're visible even though they're not user-facing.
@@ -201,7 +201,7 @@ _(Security/route-auth hardening overlaps §7 — coordinate so it's done once.)_
 
 ---
 
-## 7a. ✅ Perceived latency — bake the data layer (DONE 2026-06-28; cleanup carried)
+## bake-data-layer — ✅ Perceived latency — bake the data layer (DONE 2026-06-28; cleanup carried)
 
 > **Surfaced 2026-06-26**, picked up with the user **2026-06-28** and implemented the same
 > session. Full task log + locked design decisions:
@@ -264,7 +264,7 @@ _Risk/size: architectural, touches the services seam and several pages — hence
 
 ---
 
-## 8. ✅ Compliance / legal — CLOSED (2026-07-10)
+## compliance — ✅ Compliance / legal — CLOSED (2026-07-10)
 
 > **Closed** as a workstream: 개인정보처리방침 + 이용약관 published and footer-linked,
 > 국외 이전 disclosed (Art. 28-8, disclosure-based), and email-signup consent capture
@@ -312,7 +312,7 @@ _Needs an outside professional — cannot be closed in-repo:_
 
 ---
 
-## 9. ✅ Multi-tenant hardening (M0–M8 complete; owner-gated externalities only)
+## multi-tenant — ✅ Multi-tenant hardening (M0–M8 complete; owner-gated externalities only)
 
 > **Goal (placeholder):** make the "add a second mountain by editing JSON" promise
 > actually true. Today several paths are single-mountain hard-coded.
@@ -474,7 +474,7 @@ What M5 accounts for (verified benign):
 
 ---
 
-## 10. ✅ Testing & quality gates — **MAIN PLAN COMPLETE (merged to `main` 2026-07-16)**
+## testing — ✅ Testing & quality gates — **MAIN PLAN COMPLETE (merged to `main` 2026-07-16)**
 
 > **Goal:** coverage was **zero**; now Vitest (40 tests) + an emulator-backed
 > **Playwright e2e harness with GitHub Actions CI** are in place (harness landed
@@ -520,7 +520,7 @@ none block the completed workstream.
 
 ---
 
-## 10a. ✅ Post-composer separation + per-mountain playlist filing (DONE 2026-07-27)
+## post-composer — ✅ Post-composer separation + per-mountain playlist filing (DONE 2026-07-27)
 
 > **Goal:** stop 집사게시판 from being a second media composer, move the per-file media work
 > to the one that does the job (집사톡), and make YouTube filing per-mountain instead of
@@ -548,7 +548,7 @@ only** — no credentials in the emulator.
 
 ---
 
-## 10c. ✅ Shareable link to one cat's modal (DECIDED 2026-07-29, DONE 2026-08-01)
+## cat-modal-link — ✅ Shareable link to one cat's modal (DECIDED 2026-07-29, DONE 2026-08-01)
 
 > **Ask:** "invite someone to view a particular cat." Today the only answer is _link to
 > `/pages/cats` and tell them the name_ — there is no URL that opens a specific cat.
@@ -609,7 +609,7 @@ contained version won.
 
 ---
 
-## 10d. Per-file media in every composer (2026-07-29 → **redirected + partly DONE** 2026-07-30)
+## per-file-media — Per-file media in every composer (2026-07-29 → **redirected + partly DONE** 2026-07-30)
 
 > 🔄 **The 2026-07-29 decision was replaced by the owner on 2026-07-30, before any of it was
 > built.** It read: _"remove multiple-video upload from the composers — posts should not carry
@@ -639,7 +639,7 @@ picker now sits visibly inside a labelled 사진 or 동영상 box._
 
 ---
 
-## 10e. ✅ Post media rendering converged (DONE 2026-07-31)
+## post-media — ✅ Post media rendering converged (DONE 2026-07-31)
 
 > **Ask (owner, over one session):** the 입양홍보 feed's expanded post showed no image; 입양홍보
 > should be able to pop up on a site visit like 공지사항; and none of the per-file 제목/설명/태그
@@ -667,7 +667,7 @@ pass.
 
 ---
 
-## 10f. ✅ Post surfaces: proportion, tone, and the 30-second stall (DONE 2026-08-01)
+## post-surfaces — ✅ Post surfaces: proportion, tone, and the 30-second stall (DONE 2026-08-01)
 
 > **Ask (owner, one session):** photos in an 입양홍보 post rendered out of proportion with the
 > video beside them; the 공지사항 detail page's standing "중요한 안내사항" banner reads too
@@ -697,7 +697,7 @@ always an ISP or proxy rather than Safari itself. The fix is correct either way.
 
 ---
 
-## 10g. ✅ Videos deleted from YouTube (DONE 2026-08-01, `7e8aa1b`)
+## youtube-deletion — ✅ Videos deleted from YouTube (DONE 2026-08-01, `7e8aa1b`)
 
 > **Ask (owner):** a couple of videos were deleted on YouTube and still showed tiles in the
 > public 영상첩, filled with YouTube's grey "unavailable" placeholder.
@@ -727,7 +727,7 @@ listed in the CMS panel.)_
 
 ---
 
-## 10h. ✅ 촬영일 stopped being fabricated, and the two composers that could not set it gained the field (DONE 2026-08-02, `6e2dc49`)
+## capture-date — ✅ 촬영일 stopped being fabricated, and the two composers that could not set it gained the field (DONE 2026-08-02, `6e2dc49`)
 
 > **Ask (owner):** "when uploading videos the upload date becomes creation date."
 
@@ -766,7 +766,7 @@ fails exactly the date cases. The new field is driven in a **real browser** by 3
 
 ---
 
-## 10i. ✅ One album tile implementation instead of two (DONE 2026-08-02, `b61216a` + `82d0f07`)
+## album-tile — ✅ One album tile implementation instead of two (DONE 2026-08-02, `b61216a` + `82d0f07`)
 
 > **Ask (owner):** the photo album captions its thumbnails, the video album does not — "it's
 > likely how the video thumbnails are structured makes it difficult." Then, on seeing the code:
@@ -796,7 +796,7 @@ pinning both title paths. Full e2e 196 passed / 3 failed, all three green in iso
 
 ---
 
-## 10j. ✅ A settings screen that configured nothing, deleted (DONE 2026-08-02)
+## settings-removal — ✅ A settings screen that configured nothing, deleted (DONE 2026-08-02)
 
 > **Found while siting §10d's D2 toggle**, not reported: 앱 관리's 게시물 컬렉션 설정 tab was
 > the natural home for it, and inspecting it showed it had never worked.
@@ -833,7 +833,7 @@ in the dashboard, and a new post service adds a row. The 앱 관리 tab is gone 
 
 ---
 
-## 10k. ✅ Post detail: the wrong collection, then the wrong layout (DONE 2026-08-02)
+## post-detail — ✅ Post detail: the wrong collection, then the wrong layout (DONE 2026-08-02)
 
 > **Ask (owner):** clicking any post on `/pages/butler_talk` — and on the 집사톡 tab of
 > `/admin/posts` — showed **"Post not found."** instead of the post. Then, once they opened:
@@ -853,7 +853,7 @@ nothing rather than guessing, the shared shell, and 댓글 scoping.
 
 ---
 
-## 10l. ✅ Editing converged onto the create composers (DONE 2026-08-02)
+## edit-composers — ✅ Editing converged onto the create composers (DONE 2026-08-02)
 
 > **Ask (owner):** the CMS edit form takes media as a **pasted URL** — _"It's going to be
 > cumbersome to find the URL of an image. Is it possible to edit those posts with the creation
@@ -897,7 +897,7 @@ removal, and authorship / 게시일 unchanged. Full e2e **2× consecutive 214 / 
 
 ---
 
-## 10m. ✅ The about page has one source of truth — the CMS (DONE 2026-08-02)
+## about-cms — ✅ The about page has one source of truth — the CMS (DONE 2026-08-02)
 
 > **Ask (owner):** _"I want whatever's entered in the CMS page to be the source of truth, and
 > get rid of everything that gets in the way."_ Raised on noticing that `mountains.json` still
@@ -942,7 +942,7 @@ to serve `about-photos/**` to an anonymous reader, which the new path requires.
 
 ---
 
-## 10n. ✅ Members author and edit their own 집사톡 / 급식현황 posts (BUILT + LIVE 2026-08-03)
+## member-posts — ✅ Members author and edit their own 집사톡 / 급식현황 posts (BUILT + LIVE 2026-08-03)
 
 > **Ask (owner):** _"allow the author of 집사톡 and 급식현황 posts to edit the post"_ —
 > refined, after the finding below, to: **members may view, create and edit their own** on
@@ -992,7 +992,7 @@ Plan: [`member-post-authoring-20260802.md`](../docs/planning/completed/member-po
 
 ---
 
-## 10p. ✅ Members can post on 집사톡 but cannot attach media (FIXED + DEPLOYED 2026-08-03)
+## member-media — ✅ Members can post on 집사톡 but cannot attach media (FIXED + DEPLOYED 2026-08-03)
 
 > **Owner-raised:** _"we modified roles and permissions to allow butlers to edit their own
 > posts. I think we only thought about permissions for posts, but if you upload images
@@ -1038,7 +1038,7 @@ Plan: [`member-media-upload-permissions-20260803.md`](../docs/planning/completed
 
 ---
 
-## 10q. ✅ Authors may delete their own posts, and reply authors may edit + delete their replies (DEPLOYED 2026-08-04)
+## post-deletion — ✅ Authors may delete their own posts, and reply authors may edit + delete their replies (DEPLOYED 2026-08-04)
 
 > **Owner:** _"give the authors the permission to delete the post they created. The media can
 > survive. Also, I want to give authors the same permissions (modify & delete). For replies, I
@@ -1075,7 +1075,7 @@ check.
 
 ---
 
-## 10o. ✅ A document with no `mountainId` is undeletable by everyone (FIXED 2026-08-03)
+## no-mountain-id — ✅ A document with no `mountainId` is undeletable by everyone (FIXED 2026-08-03)
 
 > **Ask (owner):** _"deleted posts are still there in `posts_feeding` / `posts_butler`, but
 > 공지사항 / 입양홍보 delete cleanly."_
@@ -1107,7 +1107,7 @@ against the real `firestore.rules`, same admin deleting the same doc twice: **wi
 
 ---
 
-## 10r. ✅ 급식현황 publishing is gated on a check-in confirmation (DONE 2026-08-05, `c515058`)
+## feeding-checkin — ✅ 급식현황 publishing is gated on a check-in confirmation (DONE 2026-08-05, `c515058`)
 
 > **Owner:** _"let's gate the 급식현황 post with confirmation. Once the post is posted, the
 > status of the feeding spots change and there's no way you can take it back. We should at
@@ -1136,7 +1136,7 @@ spots unstamped. Flagged to the owner; also collides with the repo's log-and-re-
 
 ---
 
-## 10s. ✅ Renaming a cat is a cascade, and there is a script for it (DONE 2026-08-05, APPLIED to prod)
+## cat-rename — ✅ Renaming a cat is a cascade, and there is a script for it (DONE 2026-08-05, APPLIED to prod)
 
 > **Owner:** _"what happens when I change a cat's name? Will the cat modal and urls to the cat
 > modal break?"_ → _"can you write a script to 'refactor' a cat name?"_
@@ -1217,7 +1217,7 @@ first PR is its proof.
 
 ---
 
-## 10t. ✅ A video's YouTube 설명 is taken verbatim, empty included (DONE 2026-08-05, `551049f`)
+## youtube-description — ✅ A video's YouTube 설명 is taken verbatim, empty included (DONE 2026-08-05, `551049f`)
 
 > **Owner:** _"there is a distinct video description input field. We need to take what's in that
 > input field verbatim - empty if empty. […] I might have said something inconsistent with this
@@ -1250,7 +1250,7 @@ YouTube, so correcting an old one means editing it there.
 
 ---
 
-## 10u. 🎨 Colour has one source of truth; per-tenant theming is withdrawn (Phases 1–5 DONE 2026-08-08)
+## colour — 🎨 Colour has one source of truth; per-tenant theming is withdrawn (Phases 1–5 DONE 2026-08-08)
 
 > **Owner:** _"I want to be able to control the colors in one place… a more natural place would
 > be a file that controls design tokens."_ — and, on scope: _"tenants may not differ in color.
@@ -1309,7 +1309,7 @@ browser; they are auth-gated and no session here has had credentials.
 
 ---
 
-## 11. 🔴 Functional gaps — broken / missing nav destinations
+## nav-gaps — 🔴 Functional gaps — broken / missing nav destinations
 
 > **Functional, not design** (flagged by the user). The nav menu links to
 > destinations that 404 or aren't confirmed working — a visitor who clicks hits a
@@ -1371,7 +1371,7 @@ change to either.**
 
 ---
 
-## 12. Open decisions / sequencing
+## open-decisions — Open decisions / sequencing
 
 - ✅ **SETTLED (2026-08-08) — the work-tracking storage medium.** A single **append-only
   `registry.ndjson`** is the source of truth; **SQLite is built in memory on every script run**
@@ -1449,7 +1449,7 @@ Options.timeoutSeconds`, min 5) instead of skipping it.
 
 ---
 
-## 13. How to resume
+## resume — How to resume
 
 1. Read [`docs/handoff/HANDOFF.md`](./HANDOFF.md) — the **single, continuously-updated**
    hand-off, and the entry point. Start with its 🔜 box, which carries current state, the
